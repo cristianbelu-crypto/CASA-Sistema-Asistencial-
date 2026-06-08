@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>WhatsApp · Impacto · 1080×1080</title>
+<link rel="stylesheet" href="colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;background:#222;font-family:var(--font-body)}
+  .canvas{
+    width:1080px;height:1080px;background:#fdeef0;position:relative;overflow:hidden;
+    box-sizing:border-box;
+  }
+  /* top brand bar */
+  .top{
+    position:absolute;top:0;left:0;right:0;height:120px;background:#0B2C4A;
+    display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-sizing:border-box;
+  }
+  .lockup{display:flex;align-items:center;gap:18px}
+  .lockup .bar{width:6px;height:56px;background:#fff}
+  .lockup .name{font-family:var(--font-display);font-weight:800;font-size:38px;color:#fff;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+  .lockup .sub{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-top:5px;font-weight:500}
+  .audience{font-family:var(--font-body);font-size:14px;letter-spacing:.28em;text-transform:uppercase;color:#E34F6F;font-weight:700}
+
+  /* staircase */
+  .stair{
+    position:absolute;top:170px;left:56px;right:56px;
+    display:flex;align-items:flex-end;gap:22px;
+  }
+  .step{display:flex;flex-direction:column;align-items:flex-start;line-height:.78}
+  .step .pct{
+    font-family:var(--font-display);font-weight:800;letter-spacing:-.045em;line-height:.78;
+  }
+  .step .pct .sym{font-weight:700}
+  .step .lbl{
+    font-family:var(--font-display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    font-size:18px;margin-top:14px;
+  }
+  .s1 .pct{font-size:320px;color:#B92579}
+  .s1 .pct .sym{font-size:140px}
+  .s1 .lbl{color:#B92579}
+  .s2 .pct{font-size:220px;color:#0A9099}
+  .s2 .pct .sym{font-size:100px}
+  .s2 .lbl{color:#0A9099}
+  .s3 .pct{font-size:140px;color:#007197}
+  .s3 .pct .sym{font-size:64px}
+  .s3 .lbl{color:#007197}
+
+  /* headline + meta */
+  .headline{
+    position:absolute;left:56px;right:56px;bottom:200px;
+    font-family:var(--font-display);font-weight:800;font-size:120px;line-height:.92;
+    color:#0B2C4A;text-transform:uppercase;letter-spacing:-.02em;
+  }
+  .headline em{font-style:normal;color:#B92579}
+
+  /* footer band */
+  .foot{
+    position:absolute;left:0;right:0;bottom:0;height:140px;background:#061B2E;
+    display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-sizing:border-box;
+    color:#fff;
+  }
+  .foot .who{font-family:var(--font-display);font-weight:600;font-size:20px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+  .foot .who b{color:#fff;font-weight:700}
+  .foot .url{font-family:var(--font-display);font-weight:700;font-size:34px;letter-spacing:.02em;color:#fff;text-transform:uppercase}
+  .foot .url span{color:#0A9099}
+
+  /* corner stamp */
+  .stamp{
+    position:absolute;top:170px;right:56px;text-align:right;
+    font-family:var(--font-display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  }
+  .stamp .l1{font-size:14px;color:#0A9099;letter-spacing:.22em}
+  .stamp .l2{font-size:24px;color:#0B2C4A;margin-top:6px;line-height:1}
+  .stamp .l3{font-size:14px;color:#3B485A;margin-top:4px;letter-spacing:.18em;font-weight:600}
+</style>
+</head>
+<body>
+<div class="canvas">
+
+  <div class="top">
+    <div class="lockup">
+      <div class="bar"></div>
+      <div>
+        <div class="name">CASA</div>
+        <div class="sub">Sistema Asistencial</div>
+      </div>
+    </div>
+    <div class="audience">Abogados · ≤ 44</div>
+  </div>
+
+  <div class="stair">
+    <div class="step s1">
+      <div class="pct">50<span class="sym">%</span></div>
+      <div class="lbl">Mes 1—3</div>
+    </div>
+    <div class="step s2">
+      <div class="pct">25<span class="sym">%</span></div>
+      <div class="lbl">Mes 4—9</div>
+    </div>
+    <div class="step s3">
+      <div class="pct">10<span class="sym">%</span></div>
+      <div class="lbl">Mes 10—12</div>
+    </div>
+  </div>
+
+  <div class="headline">Un año<br>de <em>ahorro</em>.</div>
+
+  <div class="foot">
+    <div class="who">Planes <b>ORIGEN</b> y <b>ORIGEN+</b></div>
+    <div class="url"><span>→</span> casa.org.ar/cajaabogados</div>
+  </div>
+</div>
+</body>
+</html>

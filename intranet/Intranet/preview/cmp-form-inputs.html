@@ -1,0 +1,36 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 20px 24px; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-light); margin-bottom: 14px; }
+  .stack { display: flex; flex-direction: column; gap: 12px; }
+  .grp { display: flex; flex-direction: column; gap: 6px; }
+  label { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 600; color: var(--text); }
+  input, select {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px; padding: 10px 14px;
+    border: 1.5px solid #D1D5DB;
+    border-radius: 8px;
+    background: white; color: var(--text);
+    width: 100%;
+    transition: border-color 0.18s, box-shadow 0.18s;
+  }
+  input:focus, select:focus {
+    outline: none;
+    border-color: #0B2C4A;
+    box-shadow: 0 0 0 3px rgba(11,44,74,0.12);
+  }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .check { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--text-muted); }
+  .check input { width: auto; }
+</style></head><body>
+  <div class="label">Form inputs · 1.5px border · 8px radius · focus glow</div>
+  <div class="stack">
+    <div class="row">
+      <div class="grp"><label>Nombre</label><input type="text" value="María Fernanda"></div>
+      <div class="grp"><label>Matrícula</label><input type="text" placeholder="Ej. 12345 — La Plata"></div>
+    </div>
+    <div class="grp"><label>Plan de interés</label>
+      <select><option>PLUS — Completo</option><option>MED — Médico</option><option>BAS — Básico</option></select>
+    </div>
+  </div>
+</body></html>

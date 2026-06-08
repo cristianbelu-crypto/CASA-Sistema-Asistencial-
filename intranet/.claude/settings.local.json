@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:\\\\Users\\\\Administrador\\\\OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES\\\\Cristian\\\\Actualización Cuota CASA\\\\Año 2026\\\\Esquema de cuota CASA\")",
+      "Read(//c/Users/Administrador/OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES/Cristian/Actualización Cuota CASA/Año 2026/Esquema de cuota CASA/**)",
+      "Bash(Copy-Item -Path \"C:\\\\Users\\\\Administrador\\\\OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES\\\\Cristian\\\\Actualización Cuota CASA\\\\Año 2026\\\\Esquema de cuota CASA\\\\Cuotas CASA - Mayo 2026 - 2.html\" -Destination \"c:\\\\Users\\\\Administrador\\\\Documents\\\\CBELUCHI\\\\Mis documentos\\\\.claude\\\\intranet\\\\Cuotas CASA - Mayo 2026 - 2.html\" -Force)",
+      "Read(//mnt/c/Users/**)",
+      "Read(//c/Users/Administrador/**)",
+      "Bash(cmd.exe /c \"dir \\\\\"C:\\\\Users\\\\Administrador\\\\OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES\\\\\"\")",
+      "Bash(cmd.exe /c \"dir /b \\\\\"C:\\\\Users\\\\Administrador\\\\OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES\\\\\"\")",
+      "Bash(cp \"/mnt/c/Users/Administrador/OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES/Cristian/Actualización Cuota CASA/Año 2026/Esquema de cuota CASA/Cuotas CASA - Mayo 2026 - 2.html\" \"/mnt/c/Users/Administrador/Documents/CBELUCHI/Mis documentos/.claude/intranet/Cuotas CASA - Mayo 2026 - 2.html\" 2>&1 && echo \"OK\")",
+      "Bash(cp \"C:/Users/Administrador/OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES/Cristian/Actualización Cuota CASA/Año 2026/Esquema de cuota CASA/Cuotas CASA - Mayo 2026 - 2.html\" \"C:/Users/Administrador/Documents/CBELUCHI/Mis documentos/.claude/intranet/Cuotas CASA - Mayo 2026 - 2.html\" 2>&1 && echo \"OK\")",
+      "Bash(grep -n \"\\\\\\\\.doc-grid\\\\|\\\\\\\\.doc-group\\\\|\\\\\\\\.doc-card\" \"c:\\\\Users\\\\Administrador\\\\Documents\\\\CBELUCHI\\\\Mis documentos\\\\.claude\\\\intranet\\\\index.html\")",
+      "Bash(explorer \"c:\\\\Users\\\\Administrador\\\\Documents\\\\CBELUCHI\\\\Mis documentos\\\\.claude\\\\intranet\\\\index.html\")",
+      "Bash(cmd.exe /c start \"\" \"c:\\\\Users\\\\Administrador\\\\Documents\\\\CBELUCHI\\\\Mis documentos\\\\.claude\\\\intranet\\\\index.html\")",
+      "Bash(SRC=\"C:/Users/Administrador/OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES/Cristian/Actualización Cuota CASA/Año 2026/Esquema de cuota CASA\" *)"
+    ],
+    "additionalDirectories": [
+      "\\mnt\\c\\Users\\Administrador\\OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES\\Cristian\\Actualización Cuota CASA\\Año 2026\\Esquema de cuota CASA",
+      "C:\\Users\\Administrador\\OneDrive - CAJA DE PREVISION SOCIAL PARA ABOGADOS DE LA PROVINCIA DE BUENOS AIRES\\Cristian\\Actualización Cuota CASA\\Año 2026\\Esquema de cuota CASA",
+      "C:\\Users\\Administrador\\Documents\\CBELUCHI\\Mis documentos\\.claude\\intranet"
+    ]
+  }
+}

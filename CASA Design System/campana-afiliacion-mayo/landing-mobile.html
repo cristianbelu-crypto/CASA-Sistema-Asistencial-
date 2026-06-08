@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=375, initial-scale=1">
+<title>CASA · Un año de Ahorro · Abogados</title>
+<link rel="stylesheet" href="colors_and_type.css">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#fff;color:var(--fg-1);font-family:var(--font-body);font-size:15px;line-height:1.5}
+  body{max-width:375px;margin:0 auto;border-left:1px solid var(--border-1);border-right:1px solid var(--border-1);min-height:812px}
+
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border-1);padding:14px 18px;display:flex;align-items:center;gap:12px;z-index:10}
+  .lockup{display:flex;align-items:stretch;height:36px}
+  .lockup .stripe{width:4px;background:#fff;border:1px solid var(--border-1);border-right:none}
+  .lockup .block{background:var(--casa-navy);padding:0 12px;display:flex;flex-direction:column;justify-content:center}
+  .lockup .name{font-family:var(--font-display);font-weight:700;font-size:20px;color:#fff;letter-spacing:.02em;line-height:1}
+  .lockup .sub{font-size:7px;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-top:2px}
+  header .menu{margin-left:auto;background:none;border:none;cursor:pointer;color:var(--casa-navy)}
+
+  .hero{background:var(--casa-gradient-banner);color:#fff;padding:32px 22px 28px;position:relative}
+  .hero .eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#E34F6F;display:flex;align-items:center;gap:8px}
+  .hero .eyebrow .dot{width:5px;height:5px;border-radius:50%;background:#E34F6F}
+  .hero h1{font-family:var(--font-display);font-weight:700;font-size:38px;line-height:.98;letter-spacing:-.015em;text-transform:uppercase;margin:14px 0 12px;color:#fff;text-wrap:balance}
+  .hero h1 em{font-style:normal;color:#E34F6F}
+  .hero p{font-size:14px;color:rgba(255,255,255,.86);line-height:1.5;margin:0}
+
+  .tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:999px;margin-top:14px;font-size:11px;color:rgba(255,255,255,.92)}
+
+  .promo-card{background:#fff;color:var(--fg-1);border-radius:12px;padding:22px;margin-top:22px;box-shadow:0 20px 40px rgba(6,27,46,.35);position:relative}
+  .promo-card .badge{position:absolute;top:-10px;left:22px;background:var(--casa-dorado);color:#3a2a00;font-weight:700;font-size:10px;letter-spacing:.18em;text-transform:uppercase;padding:4px 10px;border-radius:4px}
+  .promo-card .pname{font-family:var(--font-display);font-weight:700;font-size:20px;color:var(--casa-navy);line-height:1.05;text-transform:uppercase;letter-spacing:-.01em;margin-top:6px}
+
+  .staircase-m{margin-top:14px;display:grid;grid-template-columns:3fr 6fr 3fr;gap:3px;align-items:end}
+  .step-m{text-align:center;border:1px solid var(--border-1);border-radius:6px 6px 0 0;padding:10px 4px 8px;display:flex;flex-direction:column;justify-content:flex-end}
+  .step-m .pct{font-family:var(--font-display);font-weight:800;font-size:24px;line-height:1;letter-spacing:-.02em}
+  .step-m .label{font-size:8px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--fg-2);margin-top:4px}
+  .step-m .months{font-size:9px;color:var(--fg-3);margin-top:2px}
+  .step-m.s1{background:rgba(185,37,121,.08);border-color:rgba(185,37,121,.4);height:120px}
+  .step-m.s1 .pct{color:var(--casa-origen)}
+  .step-m.s2{background:rgba(10,144,153,.08);border-color:rgba(10,144,153,.4);height:84px}
+  .step-m.s2 .pct{color:var(--casa-origen-plus)}
+  .step-m.s3{background:rgba(4,145,152,.08);border-color:rgba(4,145,152,.4);height:54px}
+  .step-m.s3 .pct{color:var(--casa-teal-dark)}
+
+  .btn-primary{background:var(--casa-navy);color:#fff;font-weight:600;font-size:15px;padding:14px;border-radius:6px;border:none;width:100%;cursor:pointer;letter-spacing:.02em}
+  .hero .btn{margin-top:18px;background:#fff;color:var(--casa-navy)}
+
+  section{padding:36px 22px;border-bottom:1px solid var(--border-1)}
+  section.tinted{background:var(--casa-grey-50)}
+  section.dark{background:var(--casa-navy);color:#fff;border-bottom:none}
+  .eyebrow-sec{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--casa-origen)}
+  section.dark .eyebrow-sec{color:#E34F6F}
+  h2.sec-title{font-family:var(--font-display);font-weight:700;font-size:26px;line-height:1.05;letter-spacing:-.01em;text-transform:uppercase;color:var(--casa-navy);margin:8px 0 12px}
+  section.dark h2.sec-title{color:#fff}
+  section p.sec-lead{font-size:14px;color:var(--fg-2);margin:0 0 22px}
+  section.dark p.sec-lead{color:rgba(255,255,255,.78)}
+
+  /* calculator */
+  .calc-form{background:#fff;border-radius:10px;border:1px solid var(--border-1);padding:20px}
+  .calc-form .calc-group{margin-bottom:16px}
+  .calc-form label{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--fg-2);margin-bottom:6px}
+  .seg{display:flex;border:1px solid var(--border-1);border-radius:6px;overflow:hidden}
+  .seg button{flex:1;padding:11px 4px;background:#fff;border:none;border-right:1px solid var(--border-1);cursor:pointer;font-family:var(--font-display);font-weight:600;font-size:13px;color:var(--fg-2);text-transform:uppercase;letter-spacing:.02em}
+  .seg button:last-child{border-right:none}
+  .seg button.active{background:var(--casa-navy);color:#fff}
+  .seg.plans button.active[data-plan="ORIGEN"]{background:var(--casa-origen)}
+  .seg.plans button.active[data-plan="ORIGEN-PLUS"]{background:var(--casa-origen-plus)}
+  .members{display:flex;align-items:center;gap:10px}
+  .members button{width:32px;height:32px;border-radius:50%;border:1px solid var(--border-2);background:#fff;font-size:16px;font-weight:600;cursor:pointer;color:var(--casa-navy)}
+  .members .val{font-family:var(--font-display);font-weight:700;font-size:24px;color:var(--casa-navy);width:36px;text-align:center}
+
+  .result-card{background:#fff;border:1px solid var(--border-1);border-radius:10px;padding:20px;margin-top:14px}
+  .result-card .label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--casa-origen)}
+  .result-card .plan-name{font-family:var(--font-display);font-weight:700;font-size:22px;color:var(--casa-navy);margin-top:4px;text-transform:uppercase}
+  .tier-m{display:grid;grid-template-columns:36px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--border-1);font-size:13px}
+  .tier-m:last-child{border-bottom:none}
+  .tier-m .bar{height:6px;border-radius:2px}
+  .tier-m.t1 .bar{background:var(--casa-origen);width:36px}
+  .tier-m.t2 .bar{background:var(--casa-origen-plus);width:26px}
+  .tier-m.t3 .bar{background:var(--casa-teal-dark);width:14px}
+  .tier-m .meta{font-family:var(--font-display);font-weight:600;font-size:12px;color:var(--casa-navy);text-transform:uppercase;letter-spacing:.04em}
+  .tier-m .meta-sub{font-size:10px;color:var(--fg-3);font-weight:400;text-transform:none;letter-spacing:0;margin-top:2px}
+  .tier-m .price-new{font-family:var(--font-display);font-weight:700;font-size:16px;color:var(--casa-verde);font-variant-numeric:tabular-nums;line-height:1;text-align:right}
+  .tier-m .price-old{font-size:10px;color:var(--fg-3);text-decoration:line-through;font-variant-numeric:tabular-nums}
+  .total-m{margin-top:14px;padding:14px;background:var(--casa-navy);color:#fff;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
+  .total-m .lab{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#E34F6F}
+  .total-m .val{font-family:var(--font-display);font-weight:800;font-size:22px;line-height:1;font-variant-numeric:tabular-nums}
+
+  /* plans */
+  .plans-mobile{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+  .plan-m{background:#fff;border:1px solid var(--border-1);border-radius:10px;overflow:hidden}
+  .plan-m .accent{height:5px}
+  .plan-m[data-plan=ORIGEN] .accent{background:var(--casa-origen)}
+  .plan-m[data-plan=ORIGEN-PLUS] .accent{background:var(--casa-origen-plus)}
+  .plan-m .body{padding:18px 18px 16px;display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+  .plan-m .body img{height:28px}
+  .plan-m .price{text-align:right}
+  .plan-m .price-old{font-size:11px;color:var(--fg-3);text-decoration:line-through;text-decoration-color:#c4324b}
+  .plan-m .price-new{font-family:var(--font-display);font-weight:800;font-size:22px;color:var(--casa-verde);letter-spacing:-.01em;line-height:1;font-variant-numeric:tabular-nums;margin-top:2px}
+  .plan-m .tag-m{font-size:11px;color:var(--fg-2);margin-top:6px}
+
+  /* form */
+  .form-embed-note{background:#fff3cd;border:1.5px dashed #d4a017;color:#5a4400;padding:12px 14px;font-size:11.5px;line-height:1.45;border-radius:6px;margin-bottom:14px}
+  .form-embed-note b{color:#3a2a00}
+  form.casa-form{background:#fff;color:var(--fg-1);border-radius:10px;padding:22px}
+  form.casa-form .field{display:flex;flex-direction:column;gap:5px;margin-bottom:12px}
+  form.casa-form label{font-size:11px;letter-spacing:.06em;font-weight:600;color:var(--fg-2)}
+  form.casa-form input,form.casa-form select{width:100%;padding:12px;border:1px solid var(--border-2);border-radius:6px;background:#fff;font-family:var(--font-body);font-size:14px;color:var(--fg-1)}
+  form.casa-form input:focus,form.casa-form select:focus{outline:none;border-color:var(--casa-origen-plus);box-shadow:0 0 0 3px rgba(10,144,153,.16)}
+  form.casa-form .check{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--fg-2);line-height:1.45;margin:8px 0 16px}
+  form.casa-form button[type=submit]{background:var(--casa-navy);color:#fff;border:none;padding:14px;font-size:15px;font-weight:600;border-radius:6px;cursor:pointer;width:100%}
+
+  .stat-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+  .stat-row .n{font-family:var(--font-display);font-weight:800;font-size:30px;color:#fff;letter-spacing:-.02em;line-height:1}
+  .stat-row .n em{font-style:normal;color:#E34F6F;font-size:14px;margin-left:4px}
+  .stat-row .t{font-size:11px;color:rgba(255,255,255,.7);margin-top:4px;line-height:1.4}
+
+  .faq-item{border-bottom:1px solid var(--border-1);padding:14px 0;cursor:pointer}
+  .faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;font-family:var(--font-display);font-weight:600;font-size:15px;color:var(--casa-navy);text-transform:none}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";font-size:20px;font-weight:300;color:var(--casa-origen)}
+  .faq-item[open] summary::after{content:"−"}
+  .faq-item p{font-size:13px;color:var(--fg-2);line-height:1.5;margin:8px 0 0}
+
+  footer{background:#061B2E;color:rgba(255,255,255,.65);padding:32px 22px;font-size:12px}
+  footer h4{font-family:var(--font-display);font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#fff;margin:0 0 8px}
+  footer p{margin:0;line-height:1.55}
+
+  .sticky-cta{position:sticky;bottom:0;left:0;right:0;padding:12px 14px;background:#fff;border-top:1px solid var(--border-1);box-shadow:0 -8px 20px rgba(0,0,0,.06);display:flex;gap:10px;align-items:center;z-index:20}
+  .sticky-cta .ratio{flex:1}
+  .sticky-cta .ratio .o{font-size:11px;color:var(--fg-3)}
+  .sticky-cta .ratio .n{font-family:var(--font-display);font-weight:700;font-size:14px;color:var(--casa-origen);line-height:1}
+  .sticky-cta button{flex:1.4;padding:13px;background:var(--casa-navy);color:#fff;border:none;border-radius:6px;font-weight:600;font-size:14px;cursor:pointer}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="lockup">
+    <span class="stripe"></span>
+    <span class="block">
+      <span class="name">CASA</span>
+      <span class="sub">Sistema Asistencial</span>
+    </span>
+  </span>
+  <button class="menu" aria-label="Menú">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+</header>
+
+<section class="hero">
+  <div class="eyebrow"><span class="dot"></span> Beneficio · abogados ≤ 44</div>
+  <h1>Un año<br>de <em>ahorro</em><br>en CASA.</h1>
+  <p>Descuento escalonado en tu cuota durante los primeros 12 meses en ORIGEN y ORIGEN+.</p>
+  <span class="tag">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#E34F6F" stroke-width="2.2" stroke-linecap="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg>
+    Abogados/as colegiados/as
+  </span>
+
+  <div class="promo-card">
+    <span class="badge">Programa activo</span>
+    <div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--casa-origen)">Programa de beneficios</div>
+    <div class="pname">Un año de Ahorro en CASA</div>
+
+    <div class="staircase-m">
+      <div class="step-m s1">
+        <div class="pct">50<span style="font-size:14px">%</span></div>
+        <div class="label">OFF</div>
+        <div class="months">M 1-3</div>
+      </div>
+      <div class="step-m s2">
+        <div class="pct">25<span style="font-size:14px">%</span></div>
+        <div class="label">OFF</div>
+        <div class="months">M 4-9</div>
+      </div>
+      <div class="step-m s3">
+        <div class="pct">10<span style="font-size:14px">%</span></div>
+        <div class="label">OFF</div>
+        <div class="months">M 10-12</div>
+      </div>
+    </div>
+  </div>
+
+  <button class="btn-primary btn" onclick="document.getElementById('formulario').scrollIntoView({behavior:'smooth'})">Quiero el beneficio →</button>
+</section>
+
+<section class="tinted" id="calculadora">
+  <div class="eyebrow-sec">Paso 1</div>
+  <h2 class="sec-title">Calculá tu cuota.</h2>
+  <p class="sec-lead">Plan y edad — vemos cuánto pagás en cada tramo y el ahorro al año.</p>
+
+  <div class="calc-form">
+    <div class="calc-group">
+      <label>Plan</label>
+      <div class="seg plans" id="seg-plan">
+        <button data-plan="ORIGEN" class="active">ORIGEN</button>
+        <button data-plan="ORIGEN-PLUS">ORIGEN+</button>
+      </div>
+    </div>
+    <div class="calc-group">
+      <label>Edad del titular</label>
+      <div class="seg" id="seg-age">
+        <button data-age="0" class="active">22–35</button>
+        <button data-age="1">36–40</button>
+        <button data-age="2">41–44</button>
+      </div>
+    </div>
+    <div class="calc-group">
+      <label>Hijos a adherir</label>
+      <div class="members">
+        <button id="m-minus">−</button>
+        <div class="val" id="m-val">0</div>
+        <button id="m-plus">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="result-card">
+    <div class="label">Tu cuota con el beneficio</div>
+    <div class="plan-name" id="r-name">ORIGEN</div>
+
+    <div style="margin-top:14px">
+      <div class="tier-m t1">
+        <div class="bar"></div>
+        <div>
+          <div class="meta">−50% · Mes 1-3</div>
+          <div class="meta-sub">Primeros 3 meses</div>
+        </div>
+        <div>
+          <div class="price-old" id="r-old-1">$ 247.851</div>
+          <div class="price-new" id="r-new-1">$ 123.926</div>
+        </div>
+      </div>
+      <div class="tier-m t2">
+        <div class="bar"></div>
+        <div>
+          <div class="meta">−25% · Mes 4-9</div>
+          <div class="meta-sub">6 meses siguientes</div>
+        </div>
+        <div>
+          <div class="price-old" id="r-old-2">$ 247.851</div>
+          <div class="price-new" id="r-new-2">$ 185.888</div>
+        </div>
+      </div>
+      <div class="tier-m t3">
+        <div class="bar"></div>
+        <div>
+          <div class="meta">−10% · Mes 10-12</div>
+          <div class="meta-sub">Últimos 3 meses</div>
+        </div>
+        <div>
+          <div class="price-old" id="r-old-3">$ 247.851</div>
+          <div class="price-new" id="r-new-3">$ 223.066</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="total-m">
+      <div>
+        <div class="lab">Ahorro al año</div>
+        <div style="font-size:10px;color:rgba(255,255,255,.7);margin-top:2px">vs. precio lista</div>
+      </div>
+      <div class="val" id="r-save">$ 776.580</div>
+    </div>
+  </div>
+</section>
+
+<section id="planes">
+  <div class="eyebrow-sec">Paso 2</div>
+  <h2 class="sec-title">Los dos planes.</h2>
+  <p class="sec-lead">Precios promedio aplicando el beneficio · titular 22-35 años.</p>
+
+  <div class="plans-mobile">
+    <div class="plan-m" data-plan="ORIGEN">
+      <div class="accent"></div>
+      <div class="body">
+        <div>
+          <img src="assets/logos/ORIGEN.svg" alt="ORIGEN">
+          <div class="tag-m">Tu primera cobertura</div>
+        </div>
+        <div class="price">
+          <div class="price-old">$ 247.851</div>
+          <div class="price-new">$ 179.692</div>
+          <div style="font-size:10px;color:var(--fg-3)">prom · 12m</div>
+        </div>
+      </div>
+    </div>
+    <div class="plan-m" data-plan="ORIGEN-PLUS">
+      <div class="accent"></div>
+      <div class="body">
+        <div>
+          <img src="assets/logos/ORIGEN-PLUS.svg" alt="ORIGEN+">
+          <div class="tag-m">Más prestadores, menos coseguros</div>
+        </div>
+        <div class="price">
+          <div class="price-old">$ 335.845</div>
+          <div class="price-new">$ 243.488</div>
+          <div style="font-size:10px;color:var(--fg-3)">prom · 12m</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="formulario">
+  <div class="eyebrow-sec">Paso 3</div>
+  <h2 class="sec-title">Solicitá el contacto.</h2>
+  <p class="sec-lead">Dejanos tus datos. Una representante te llama.</p>
+
+  <div class="form-embed-note"><b>Mock:</b> acá va embebido el form Brevo actual con un campo oculto <code>CAMPANA</code>.</div>
+
+  <form class="casa-form" onsubmit="event.preventDefault();alert('Formulario enviado (mock)');">
+    <div class="field"><label>Nombre y apellido *</label><input type="text" required placeholder="María Gómez"></div>
+    <div class="field"><label>Email *</label><input type="email" required placeholder="maria@correo.com"></div>
+    <div class="field"><label>WhatsApp *</label><input type="tel" required placeholder="+54 9 11 ..."></div>
+    <div class="field"><label>Edad *</label><input type="number" required min="22" max="44" placeholder="32"></div>
+    <div class="field"><label>Matrícula profesional *</label><input type="text" required placeholder="T° XX F° XXXX"></div>
+    <div class="field"><label>Plan de interés</label>
+      <select>
+        <option selected>ORIGEN</option>
+        <option>ORIGEN+</option>
+        <option>Que me asesoren</option>
+      </select>
+    </div>
+    <div class="check"><input type="checkbox" required><label>Acepto la política de privacidad y autorizo a CASA a contactarme.</label></div>
+    <button type="submit">Solicitar contacto →</button>
+  </form>
+
+  <div class="stat-row">
+    <div><div class="n">12<em>meses</em></div><div class="t">de beneficio escalonado</div></div>
+    <div><div class="n">~26<em>%</em></div><div class="t">ahorro promedio anual</div></div>
+    <div><div class="n">500<em>+</em></div><div class="t">prestadores en el país</div></div>
+    <div><div class="n">24<em>/7</em></div><div class="t">atención y urgencias</div></div>
+  </div>
+</section>
+
+<section class="tinted" id="preguntas">
+  <div class="eyebrow-sec">Preguntas</div>
+  <h2 class="sec-title">Sobre el beneficio.</h2>
+
+  <details class="faq-item" open><summary>¿Quiénes acceden?</summary><p>Abogados/as colegiados/as de hasta 44 años inclusive al momento de la afiliación a planes ORIGEN u ORIGEN+.</p></details>
+  <details class="faq-item"><summary>¿Cómo se aplica?</summary><p>La representante CASA carga el beneficio al confirmar la afiliación. La primera factura ya viene con el 50%.</p></details>
+  <details class="faq-item"><summary>¿Y después de los 12 meses?</summary><p>La cuota vuelve a grilla. Te avisamos con 30 días de anticipación.</p></details>
+  <details class="faq-item"><summary>¿Aplica al grupo familiar?</summary><p>Sí. El descuento se aplica sobre la cuota total del grupo adherido al titular.</p></details>
+</section>
+
+<footer>
+  <h4>CASA Sistema Asistencial</h4>
+  <p>Entidad de medicina prepaga · RNEMP Nº ###</p>
+  <p style="margin-top:10px">0800-888-CASA · afiliados@casa.org.ar</p>
+  <p style="margin-top:14px;font-size:10px;opacity:.6">Programa "Un año de Ahorro en CASA" · Abogados/as ≤44 · planes ORIGEN y ORIGEN+. Sujeto a aprobación.</p>
+</footer>
+
+<div class="sticky-cta">
+  <div class="ratio">
+    <div class="o">12 meses</div>
+    <div class="n">50% · 25% · 10%</div>
+  </div>
+  <button onclick="document.getElementById('formulario').scrollIntoView({behavior:'smooth'})">Quiero el beneficio</button>
+</div>
+
+<script>
+  const PRICES = {
+    'ORIGEN':      [247851, 260245, 273257],
+    'ORIGEN-PLUS': [335845, 347963, 370269],
+  };
+  const HIJO_PRICE = { 'ORIGEN': 117836, 'ORIGEN-PLUS': 137152 };
+  const PLAN_NAMES = { 'ORIGEN':'ORIGEN', 'ORIGEN-PLUS':'ORIGEN+' };
+  const TIERS = [{discount:.50,months:3},{discount:.25,months:6},{discount:.10,months:3}];
+  let state = { plan:'ORIGEN', ageIdx:0, members:0 };
+  const fmt = n => '$ ' + Math.round(n).toLocaleString('es-AR');
+  function setActive(group,attr,val){ document.querySelectorAll('#'+group+' button').forEach(b=>b.classList.toggle('active', b.getAttribute(attr)===String(val))); }
+  function recalc(){
+    const base = PRICES[state.plan][state.ageIdx];
+    const total = base + state.members * HIJO_PRICE[state.plan];
+    document.getElementById('r-name').textContent = PLAN_NAMES[state.plan];
+    let savings = 0;
+    TIERS.forEach((t,i)=>{
+      const d = total*(1-t.discount);
+      savings += (total-d)*t.months;
+      document.getElementById('r-old-'+(i+1)).textContent = fmt(total);
+      document.getElementById('r-new-'+(i+1)).textContent = fmt(d);
+    });
+    document.getElementById('r-save').textContent = fmt(savings);
+  }
+  document.querySelectorAll('#seg-plan button').forEach(b=>b.onclick=()=>{state.plan=b.dataset.plan;setActive('seg-plan','data-plan',b.dataset.plan);recalc()});
+  document.querySelectorAll('#seg-age button').forEach(b=>b.onclick=()=>{state.ageIdx=+b.dataset.age;setActive('seg-age','data-age',b.dataset.age);recalc()});
+  document.getElementById('m-minus').onclick=()=>{if(state.members>0){state.members--;document.getElementById('m-val').textContent=state.members;recalc()}};
+  document.getElementById('m-plus').onclick =()=>{if(state.members<5){state.members++;document.getElementById('m-val').textContent=state.members;recalc()}};
+</script>
+
+</body>
+</html>

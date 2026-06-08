@@ -1,0 +1,48 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 0; background: var(--bg); }
+  .wrap { padding: 22px 24px; background: #F4F6FA; }
+  .label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .mod {
+    background: white; border-radius: 12px;
+    border: 1px solid #D8DEE9;
+    box-shadow: 0 2px 12px rgba(26,58,107,0.09);
+    overflow: hidden;
+  }
+  .head { padding: 14px 16px 10px; display: flex; gap: 10px; align-items: flex-start; }
+  .ic { width: 36px; height: 36px; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .ic-az { background: #EAF0FB; color: #2356A8; }
+  .ic-vd { background: #E5F5F0; color: #1D7A5F; }
+  .ic-rd { background: #FDECEA; color: #C0392B; }
+  .name { font-family: 'Segoe UI', system-ui; font-size: 13px; font-weight: 700; margin-bottom: 3px; color: var(--text); }
+  .desc { font-family: 'Segoe UI', system-ui; font-size: 11px; color: #5A6478; line-height: 1.5; }
+  .tags { padding: 0 16px 12px; display: flex; gap: 5px; flex-wrap: wrap; }
+  .tag { font-family: 'Segoe UI', system-ui; font-size: 10px; padding: 2px 9px; border-radius: 20px; font-weight: 600; }
+  .t-az { background: #EAF0FB; color: #2356A8; }
+  .t-vd { background: #E5F5F0; color: #1D7A5F; }
+  .foot { border-top: 1px solid #D8DEE9; padding: 7px 16px; display: flex; justify-content: space-between; align-items: center; }
+  .upd { font-family: 'Segoe UI', system-ui; font-size: 10px; color: #5A6478; }
+  .cta { font-family: 'Segoe UI', system-ui; font-size: 11px; font-weight: 600; color: #2356A8; }
+</style></head><body data-surface="intranet">
+  <div class="wrap">
+    <div class="label">Intranet · module cards</div>
+    <div class="grid">
+      <div class="mod">
+        <div class="head"><div class="ic ic-az">📋</div><div><div class="name">Cartilla médica</div><div class="desc">Buscador por especialidad y sede.</div></div></div>
+        <div class="tags"><span class="tag t-az">Web</span><span class="tag t-vd">Actualizado</span></div>
+        <div class="foot"><span class="upd">May 2026</span><span class="cta">Abrir →</span></div>
+      </div>
+      <div class="mod">
+        <div class="head"><div class="ic ic-vd">💰</div><div><div class="name">Reintegros</div><div class="desc">Montos por plan y práctica.</div></div></div>
+        <div class="tags"><span class="tag t-vd">Mensual</span></div>
+        <div class="foot"><span class="upd">Mayo 2026</span><span class="cta">Abrir →</span></div>
+      </div>
+      <div class="mod">
+        <div class="head"><div class="ic ic-rd">⚠️</div><div><div class="name">Alta complejidad</div><div class="desc">Protocolos AM-01 a AM-12.</div></div></div>
+        <div class="tags"><span class="tag t-az">Protocolo</span></div>
+        <div class="foot"><span class="upd">Mar 2026</span><span class="cta">Abrir →</span></div>
+      </div>
+    </div>
+  </div>
+</body></html>

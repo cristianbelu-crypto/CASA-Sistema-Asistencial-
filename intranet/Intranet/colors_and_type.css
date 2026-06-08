@@ -1,0 +1,324 @@
+/* =========================================================
+   CASA Design System — Foundations
+   Colors · Type · Spacing · Radii · Shadow · Motion
+
+   Two surfaces share this file:
+   - Sitio Web (public): Poppins/Inter, richer palette
+   - Intranet (internal): Segoe UI/system, denser, slightly cooler
+
+   Variables are namespaced when they diverge:
+     --web-*    sitio web
+     --net-*    intranet
+   Shared brand variables have no prefix.
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+
+/* ---------------------------------------------------------
+   1 · COLOR — brand
+   ---------------------------------------------------------
+   The CASA palette is built around two navies (one slightly
+   warmer for the public site, one cooler for the intranet),
+   a medical teal, an institutional green, and three
+   functional accents (orange, red, violet).
+   --------------------------------------------------------- */
+:root {
+
+  /* ▸ Web-surface primary */
+  --web-primary:        #0B2C4A;   /* navy — H1, primary btn, header, gradients */
+  --web-primary-dark:   #071E33;   /* deepest — hover, footer */
+  --web-primary-light:  #1A5080;   /* mid — links, alt headers */
+  --web-primary-tint:   #E3EDF7;   /* navy 6% — chip bg, info surfaces */
+
+  /* ▸ Intranet-surface primary */
+  --net-primary:        #1A3A6B;   /* navy — topbar, plan-card headers */
+  --net-primary-mid:    #2356A8;   /* mid — links, accent fills */
+  --net-primary-tint:   #EAF0FB;   /* navy 8% — surfaces, chips */
+  --net-primary-deep:   #17345E;   /* deepest — cartilla matrix th */
+
+  /* ▸ Shared accents (semantic) */
+  --teal:               #16A085;   /* health/secondary cta */
+  --teal-tint:          #D5F4E6;
+
+  --green:              #27AE60;   /* web — yes / monto */
+  --green-net:          #1D7A5F;   /* intranet — verde */
+  --green-tint:         #E5F5F0;
+
+  --orange:             #E67E22;   /* web — ribbon, sede */
+  --orange-net:         #E07B30;   /* intranet — naranja */
+  --orange-tint:        #FDF0E6;
+
+  --red:                #C0392B;   /* alta complejidad, urgent */
+  --red-tint:           #FDECEA;
+
+  --violet:             #6B4DA6;   /* jubilados, occasional */
+  --violet-tint:        #F0EBF8;
+
+  /* ▸ Neutrals — text + surface */
+  --text:               #1E2535;
+  --text-strong:        #1A202C;
+  --text-muted:         #5A6478;   /* secondary copy */
+  --text-light:         #9CA3AF;   /* tertiary, captions */
+  --border:             #D1D5DB;
+  --border-soft:        #D8DEE9;
+  --border-light:       #E5E7EB;
+  --bg:                 #F4F6FA;   /* page bg */
+  --bg-alt:             #EEF2F5;   /* alternate bg, card footers */
+  --bg-cartera:         #F0F2F7;   /* cartera chip / sub-table */
+  --white:              #FFFFFF;
+  --black:              #000000;
+
+
+/* ---------------------------------------------------------
+   2 · SEMANTIC color mappings
+   ---------------------------------------------------------
+   These are the variables components should consume.
+   Switch surface by overriding --primary / --primary-tint
+   on a wrapper (see body[data-surface="intranet"]).
+   --------------------------------------------------------- */
+  --primary:            var(--web-primary);
+  --primary-dark:       var(--web-primary-dark);
+  --primary-light:      var(--web-primary-light);
+  --primary-tint:       var(--web-primary-tint);
+
+  --link:               var(--web-primary-light);
+  --link-hover:         var(--web-primary);
+
+  --success:            var(--green);
+  --success-tint:       var(--green-tint);
+  --warning:            var(--orange);
+  --warning-tint:       var(--orange-tint);
+  --danger:             var(--red);
+  --danger-tint:        var(--red-tint);
+  --info:               var(--teal);
+  --info-tint:          var(--teal-tint);
+
+
+/* ---------------------------------------------------------
+   3 · TYPE
+   ---------------------------------------------------------
+   Web heading: Poppins, weight 800/900, tight tracking.
+   Web body:    Inter, weight 400–700.
+   Intranet:    Segoe UI + system fallback (no webfont).
+   Mono:        IBM Plex Mono — plan codes, micro-labels.
+   --------------------------------------------------------- */
+  --font-heading:       'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body:          'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-system:        'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono:          'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* size scale — base 16 */
+  --fs-xxs:             10px;
+  --fs-xs:              11px;
+  --fs-sm:              13px;
+  --fs-base:            15px;
+  --fs-md:              16px;
+  --fs-lg:              18px;
+  --fs-xl:              22px;
+  --fs-2xl:             28px;
+  --fs-3xl:             36px;
+  --fs-4xl:             48px;
+  --fs-5xl:             60px;
+
+  --lh-tight:           1.15;
+  --lh-snug:            1.3;
+  --lh-base:            1.6;
+  --lh-relaxed:         1.75;
+
+  --ls-eyebrow:         1.4px;
+  --ls-button:          0.4px;
+  --ls-heading:         -0.5px;
+  --ls-heading-tight:   -1px;
+
+
+/* ---------------------------------------------------------
+   4 · SPACING
+   --------------------------------------------------------- */
+  --space-1:            4px;
+  --space-2:            8px;
+  --space-3:            12px;
+  --space-4:            16px;
+  --space-5:            20px;
+  --space-6:            24px;
+  --space-7:            28px;
+  --space-8:            32px;
+  --space-10:           40px;
+  --space-12:           48px;
+  --space-14:           56px;
+  --space-16:           64px;
+  --space-20:           80px;
+
+  --container-max:      1280px;
+  --container-pad:      24px;
+  --header-h:           72px;
+  --header-h-intranet:  54px;
+
+
+/* ---------------------------------------------------------
+   5 · RADIUS
+   --------------------------------------------------------- */
+  --radius-xs:          6px;
+  --radius-sm:          8px;
+  --radius:             12px;
+  --radius-lg:          16px;
+  --radius-pill:        50px;   /* primary CTAs, filter chips */
+  --radius-circle:      50%;
+
+
+/* ---------------------------------------------------------
+   6 · SHADOW
+   ---------------------------------------------------------
+   All shadows tint with primary-navy alpha (not pure black).
+   This is what gives CASA cards their "soft official" feel.
+   --------------------------------------------------------- */
+  --shadow-sm:          0 2px 8px rgba(11, 44, 74, 0.08);
+  --shadow:             0 2px 12px rgba(11, 44, 74, 0.09);
+  --shadow-md:          0 4px 20px rgba(11, 44, 74, 0.15);
+  --shadow-lg:          0 10px 40px rgba(11, 44, 74, 0.18);
+  --shadow-xl:          0 20px 60px rgba(11, 44, 74, 0.22);
+
+  /* topbar drop */
+  --shadow-topbar:      0 2px 10px rgba(0, 0, 0, 0.3);
+
+
+/* ---------------------------------------------------------
+   7 · MOTION
+   --------------------------------------------------------- */
+  --ease:               cubic-bezier(0.4, 0, 0.2, 1);
+  --t-fast:             0.14s;
+  --t:                  0.18s;
+  --t-med:              0.3s;
+  --t-slow:             0.55s;
+}
+
+
+/* ---------------------------------------------------------
+   8 · SURFACE SWITCH — Intranet
+   ---------------------------------------------------------
+   Apply data-surface="intranet" on a wrapper to swap the
+   palette + font without rewriting components.
+   --------------------------------------------------------- */
+body[data-surface="intranet"],
+[data-surface="intranet"] {
+  --primary:        var(--net-primary);
+  --primary-dark:   var(--net-primary-deep);
+  --primary-light:  var(--net-primary-mid);
+  --primary-tint:   var(--net-primary-tint);
+  --link:           var(--net-primary-mid);
+  --link-hover:     var(--net-primary);
+  --warning:        var(--orange-net);
+  --success:        var(--green-net);
+  --font-body:      var(--font-system);
+  --font-heading:   var(--font-system);
+  --header-h:       var(--header-h-intranet);
+  --fs-base:        15px;
+}
+
+
+/* ---------------------------------------------------------
+   9 · BASE TYPE STYLES — semantic
+   ---------------------------------------------------------
+   Drop these classes (or :where selectors) onto raw HTML
+   to get CASA-typography automatically.
+   --------------------------------------------------------- */
+
+.casa-h1, h1.casa, [data-casa="h1"] {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: clamp(2rem, 5vw, var(--fs-4xl));
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-heading-tight);
+  color: var(--primary);
+}
+
+.casa-h2, h2.casa, [data-casa="h2"] {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3.5vw, var(--fs-2xl));
+  line-height: 1.2;
+  letter-spacing: var(--ls-heading);
+  color: var(--primary);
+}
+
+.casa-h3, h3.casa, [data-casa="h3"] {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--fs-lg);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-heading);
+  color: var(--text);
+}
+
+.casa-eyebrow, [data-casa="eyebrow"] {
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--ls-eyebrow);
+  color: var(--primary);
+}
+
+.casa-body, p.casa, [data-casa="body"] {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: var(--lh-base);
+  color: var(--text);
+}
+
+.casa-muted, [data-casa="muted"] {
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-base);
+  color: var(--text-muted);
+}
+
+.casa-caption, [data-casa="caption"] {
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  color: var(--text-light);
+  letter-spacing: 0.2px;
+}
+
+.casa-stat-num, [data-casa="stat-num"] {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: clamp(2.2rem, 4vw, var(--fs-2xl));
+  line-height: 1;
+  letter-spacing: var(--ls-heading);
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.casa-stat-label, [data-casa="stat-label"] {
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--text-muted);
+}
+
+.casa-code, [data-casa="code"] {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.4px;
+  color: var(--text-muted);
+}
+
+
+/* ---------------------------------------------------------
+  10 · BASE RESETS — minimal
+  --------------------------------------------------------- */
+.casa-scope, .casa-scope *,
+.casa-scope *::before, .casa-scope *::after {
+  box-sizing: border-box;
+}
+
+.casa-scope {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: var(--lh-base);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

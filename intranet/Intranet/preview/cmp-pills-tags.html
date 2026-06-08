@@ -1,0 +1,41 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 22px 24px; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-light); margin-bottom: 16px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .pill {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px; font-weight: 600;
+    padding: 6px 14px; border-radius: 50px;
+    border: 2px solid #0B2C4A; background: transparent; color: #0B2C4A;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+  .pill.active, .pill:hover { background: #0B2C4A; color: white; }
+
+  .tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px; font-weight: 600;
+    padding: 3px 10px; border-radius: 20px;
+  }
+  .t-az { background: #EAF0FB; color: #2356A8; }
+  .t-vd { background: #E5F5F0; color: #1D7A5F; }
+  .t-nr { background: #FDF0E6; color: #E07B30; }
+  .t-vi { background: #F0EBF8; color: #6B4DA6; }
+  .t-rd { background: #FDECEA; color: #C0392B; }
+  .t-gr { background: #F0F2F7; color: #5A6478; }
+  .stack { display: flex; flex-direction: column; gap: 12px; }
+  .lbl { font-family: 'Inter', sans-serif; font-size: 11px; color: var(--text-muted); }
+</style></head><body>
+  <div class="label">Pills · filters · tags</div>
+  <div class="stack">
+    <div>
+      <div class="lbl">Filter pills (planes page)</div>
+      <div class="row" style="margin-top:8px"><button class="pill active">Todos los planes</button><button class="pill">Activos</button><button class="pill">Jubilados</button><button class="pill">Jóvenes</button></div>
+    </div>
+    <div>
+      <div class="lbl">Category tags</div>
+      <div class="row" style="margin-top:8px"><span class="tag t-az">Plan</span><span class="tag t-vd">Reintegro</span><span class="tag t-nr">Sede</span><span class="tag t-vi">Jubilados</span><span class="tag t-rd">Urgente</span><span class="tag t-gr">Cartera</span></div>
+    </div>
+  </div>
+</body></html>

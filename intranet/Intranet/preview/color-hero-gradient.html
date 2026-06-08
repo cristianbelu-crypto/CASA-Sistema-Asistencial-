@@ -1,0 +1,62 @@
+<!-- @dsCard group="Colors" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 0; }
+  .grad {
+    height: 220px;
+    background: linear-gradient(135deg, #0B2C4A 0%, #071E33 55%, #051A28 100%);
+    position: relative;
+    overflow: hidden;
+    color: white;
+    padding: 28px 30px;
+    font-family: 'Poppins', sans-serif;
+  }
+  .grad::before {
+    content: '';
+    position: absolute;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+    top: -110px; right: -80px;
+  }
+  .grad::after {
+    content: '';
+    position: absolute;
+    width: 220px; height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(22,160,133,0.16) 0%, transparent 70%);
+    bottom: -80px; left: 6%;
+  }
+  .grad .eye {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px; font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #D5F4E6;
+    background: rgba(22,160,133,0.2);
+    border: 1px solid rgba(22,160,133,0.4);
+    backdrop-filter: blur(10px);
+    display: inline-block;
+    padding: 4px 12px; border-radius: 50px;
+    position: relative; z-index: 2;
+  }
+  .grad h1 {
+    font-size: 28px; font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+    margin: 14px 0 0; position: relative; z-index: 2;
+  }
+  .specs {
+    padding: 12px 24px;
+    background: var(--bg);
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 0.3px;
+  }
+</style></head><body>
+  <div class="grad">
+    <span class="eye">Cobertura para abogados bonaerenses</span>
+    <h1>Una cobertura<br>pensada para vos</h1>
+  </div>
+  <div class="specs">linear-gradient(135°, #0B2C4A → #071E33 → #051A28) · radial blobs: white 8% / teal 16% · float keyframe 20s</div>
+</body></html>

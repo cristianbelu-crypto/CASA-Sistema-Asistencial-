@@ -1,0 +1,32 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 24px; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-light); margin-bottom: 16px; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .btn {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700; font-size: 14px;
+    padding: 12px 28px; border-radius: 50px;
+    border: 2px solid transparent;
+    cursor: pointer; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .btn-primary { background: #0B2C4A; color: white; border-color: #0B2C4A; }
+  .btn-primary:hover { background: #071E33; transform: translateY(-2px); box-shadow: 0 10px 40px rgba(11,44,74,0.18); }
+  .btn-outline { background: transparent; color: #0B2C4A; border-color: #0B2C4A; }
+  .btn-outline:hover { background: #0B2C4A; color: white; transform: translateY(-2px); }
+  .btn-teal { background: #16A085; color: white; border-color: #16A085; }
+  .btn-teal:hover { background: #0d8659; }
+  .btn-sm { font-size: 12px; padding: 8px 18px; }
+  .specs { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--text-muted); margin-top: 14px; }
+</style></head><body>
+  <div class="label">Buttons · pill primary CTAs</div>
+  <div class="row">
+    <a class="btn btn-primary">Quiero afiliarme</a>
+    <a class="btn btn-outline">Ver detalle</a>
+    <a class="btn btn-teal">Telemedicina</a>
+    <a class="btn btn-primary btn-sm">Afiliarme</a>
+  </div>
+  <div class="specs">radius 50px · 12/28 pad · weight 700 · 2px border · hover: −2px Y + lg shadow</div>
+</body></html>

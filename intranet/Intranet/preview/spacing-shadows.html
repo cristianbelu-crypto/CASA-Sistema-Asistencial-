@@ -1,0 +1,25 @@
+<!-- @dsCard group="Spacing" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 22px 24px; background: var(--bg); }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 18px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .box {
+    background: var(--white); border: 1px solid var(--border-light);
+    border-radius: 12px; padding: 18px 14px 14px;
+    text-align: center;
+  }
+  .b1 { box-shadow: 0 2px 8px rgba(11,44,74,0.08); }
+  .b2 { box-shadow: 0 4px 20px rgba(11,44,74,0.15); }
+  .b3 { box-shadow: 0 10px 40px rgba(11,44,74,0.18); }
+  .b4 { box-shadow: 0 20px 60px rgba(11,44,74,0.22); }
+  .name { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 700; color: var(--text); margin-top: 8px; }
+  .role { font-family: 'IBM Plex Mono', monospace; font-size: 9px; color: var(--text-muted); margin-top: 4px; }
+</style></head><body>
+  <div class="label">Shadow ramp · all tints navy α, never black</div>
+  <div class="grid">
+    <div class="box b1"><div class="name">shadow-sm</div><div class="role">2 / 8 / .08 · resting</div></div>
+    <div class="box b2"><div class="name">shadow-md</div><div class="role">4 / 20 / .15 · hover</div></div>
+    <div class="box b3"><div class="name">shadow-lg</div><div class="role">10 / 40 / .18 · hero cta</div></div>
+    <div class="box b4"><div class="name">shadow-xl</div><div class="role">20 / 60 / .22 · modal</div></div>
+  </div>
+</body></html>

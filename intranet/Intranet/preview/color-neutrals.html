@@ -1,0 +1,28 @@
+<!-- @dsCard group="Colors" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 18px 24px; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-light); margin-bottom: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .sw { border-radius: 10px; padding: 14px 12px 10px; min-height: 92px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm); border: 1px solid var(--border-light); }
+  .sw .name { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 700; }
+  .sw .hex { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--text-muted); }
+  .sw .role { font-family: 'Inter', sans-serif; font-size: 10px; color: var(--text-muted); margin-top: auto; }
+  .dark { color: white; border-color: transparent; }
+  .dark .hex, .dark .role { color: rgba(255,255,255,0.78); }
+  .s1 { background: #1E2535; } .s1.dark { color: white; }
+  .s2 { background: #5A6478; color: white; }
+  .s3 { background: #9CA3AF; color: white; }
+  .s4 { background: #D1D5DB; color: var(--text); }
+  .s4 .hex, .s4 .role { color: var(--text-muted); }
+  .s5 { background: #F4F6FA; color: var(--text); }
+  .s5 .hex, .s5 .role { color: var(--text-muted); }
+</style></head><body>
+  <div class="label">Neutrals · text & surface</div>
+  <div class="grid">
+    <div class="sw s1 dark"><div><div class="name">Text</div><div class="hex">#1E2535</div></div><div class="role">body copy</div></div>
+    <div class="sw s2 dark"><div><div class="name">Muted</div><div class="hex">#5A6478</div></div><div class="role">secondary copy</div></div>
+    <div class="sw s3 dark"><div><div class="name">Light</div><div class="hex">#9CA3AF</div></div><div class="role">captions</div></div>
+    <div class="sw s4"><div><div class="name">Border</div><div class="hex">#D1D5DB</div></div><div class="role">hairlines</div></div>
+    <div class="sw s5"><div><div class="name">BG</div><div class="hex">#F4F6FA</div></div><div class="role">page bg</div></div>
+  </div>
+</body></html>

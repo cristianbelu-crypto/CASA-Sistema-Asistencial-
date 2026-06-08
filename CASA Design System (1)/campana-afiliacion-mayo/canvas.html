@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1400, initial-scale=1">
+<title>CASA · Canvas de diseño</title>
+<link rel="stylesheet" href="colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#f0eee9;font-family:var(--font-body)}
+  iframe{border:none;background:#fff;display:block;width:100%;height:100%}
+  .note{font-family:var(--font-body);font-size:13px;color:var(--fg-2);line-height:1.5;padding:20px;background:#fffbe7;border:1px solid #f0d97a;border-radius:8px}
+  .note h4{margin:0 0 8px;font-family:var(--font-display);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#5a4400}
+  .note ul{padding-left:18px;margin:0}
+  .note li{margin-bottom:4px}
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="design-canvas.jsx"></script>
+
+<script type="text/babel">
+function Frame({ src, scale = 1, w, h }) {
+  return (
+    <div style={{
+      width: w, height: h, overflow: 'hidden', background: '#fff',
+      position: 'relative'
+    }}>
+      <iframe src={src} style={{
+        width: w / scale, height: h / scale,
+        transform: `scale(${scale})`, transformOrigin: '0 0',
+        border: 'none', background: '#fff'
+      }} />
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <DesignCanvas>
+
+      <DCSection id="overview" title="Un año de Ahorro en CASA · Campaña abogados" subtitle="Email de prospección + landing con calculadora, comparativo y formulario · descuento escalonado 50/25/10">
+        <DCArtboard id="readme" label="Lectura rápida" width={520} height={760}>
+          <div style={{padding:'44px 40px',height:'100%',boxSizing:'border-box',background:'#fff',fontFamily:'var(--font-body)',color:'var(--fg-1)',overflow:'auto'}}>
+            <div style={{fontSize:12,letterSpacing:'.22em',textTransform:'uppercase',fontWeight:600,color:'var(--casa-origen)'}}>CASA · Campaña abogados</div>
+            <h1 style={{fontFamily:'var(--font-display)',fontWeight:700,fontSize:38,lineHeight:1.05,letterSpacing:'-.01em',textTransform:'uppercase',color:'var(--casa-navy)',margin:'12px 0 18px'}}>Un año de Ahorro en CASA</h1>
+            <p style={{margin:'0 0 14px',fontSize:14,lineHeight:1.55,color:'var(--fg-2)'}}>Renovación del envío + landing dedicada al programa de beneficios para profesionales del derecho.</p>
+            <h4 style={{fontFamily:'var(--font-display)',fontSize:14,letterSpacing:'.06em',textTransform:'uppercase',color:'var(--casa-navy)',margin:'24px 0 8px'}}>Qué hay en este canvas</h4>
+            <ul style={{margin:0,paddingLeft:18,fontSize:13.5,lineHeight:1.7,color:'var(--fg-1)'}}>
+              <li><b>2 emails</b> — sobrio e impacto</li>
+              <li><b>Landing desktop</b> — hero + calculadora + comparativo + form + FAQ</li>
+              <li><b>Landing mobile</b> — adaptada a 375px</li>
+              <li><b>Pantalla éxito</b> — confirmación + timeline</li>
+              <li><b>Nota técnica</b> — integración Brevo / GroupWise</li>
+            </ul>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="notes" label="Brevo + GroupWise · cómo llegan los datos" width={760} height={760}>
+          <Frame src="notas-formulario.html" w={760} h={760} scale={0.78} />
+        </DCArtboard>
+      </DCSection>
+
+      <DCSection id="emails" title="Email · 2 variantes" subtitle="Mismo contenido, dos abordajes de tono. Renderizan a 600px">
+        <DCArtboard id="email-a" label="A · Sobrio (institucional)" width={600} height={1180}>
+          <Frame src="email-sobrio.html" w={600} h={1180} scale={1} />
+        </DCArtboard>
+        <DCArtboard id="email-b" label="B · Impacto (30% gigante)" width={600} height={1180}>
+          <Frame src="email-impacto.html" w={600} h={1180} scale={1} />
+        </DCArtboard>
+      </DCSection>
+
+      <DCSection id="landing" title="Landing desktop" subtitle="Una sola página con hero + calculadora + comparativo + form + FAQ. Calculadora y form son interactivos.">
+        <DCArtboard id="landing-desktop" label="Landing · 1280 px" width={1280} height={900}>
+          <Frame src="landing.html" w={1280} h={3800} scale={0.62} />
+        </DCArtboard>
+      </DCSection>
+
+      <DCSection id="mobile" title="Mobile + estado de éxito" subtitle="375px (iPhone) con CTA sticky abajo · pantalla post-envío con timeline">
+        <DCArtboard id="landing-mob" label="Landing mobile · 375 px" width={420} height={900}>
+          <Frame src="landing-mobile.html" w={375} h={2400} scale={1} />
+        </DCArtboard>
+        <DCArtboard id="exito" label="Estado éxito (post-envío)" width={900} height={900}>
+          <Frame src="landing-exito.html" w={1200} h={900} scale={0.75} />
+        </DCArtboard>
+      </DCSection>
+
+    </DesignCanvas>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+
+</body>
+</html>

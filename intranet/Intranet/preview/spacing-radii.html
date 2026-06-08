@@ -1,0 +1,24 @@
+<!-- @dsCard group="Spacing" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 18px 24px; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-light); margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; align-items: end; }
+  .col { text-align: center; }
+  .swatch { background: var(--web-primary); margin: 0 auto 8px; }
+  .key { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--text-muted); }
+  .px { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--text-light); margin-top: 1px; }
+  .r1 .swatch { width: 60px; height: 60px; border-radius: 6px; }
+  .r2 .swatch { width: 60px; height: 60px; border-radius: 8px; }
+  .r3 .swatch { width: 60px; height: 60px; border-radius: 12px; }
+  .r4 .swatch { width: 60px; height: 60px; border-radius: 16px; }
+  .r5 .swatch { width: 90px; height: 36px; border-radius: 50px; }
+</style></head><body>
+  <div class="label">Radius scale</div>
+  <div class="grid">
+    <div class="col r1"><div class="swatch"></div><div class="key">--radius-xs</div><div class="px">6 · inputs sm</div></div>
+    <div class="col r2"><div class="swatch"></div><div class="key">--radius-sm</div><div class="px">8 · inputs / chips</div></div>
+    <div class="col r3"><div class="swatch"></div><div class="key">--radius</div><div class="px">12 · cards</div></div>
+    <div class="col r4"><div class="swatch"></div><div class="key">--radius-lg</div><div class="px">16 · forms / hero</div></div>
+    <div class="col r5"><div class="swatch"></div><div class="key">--radius-pill</div><div class="px">50 · CTAs</div></div>
+  </div>
+</body></html>

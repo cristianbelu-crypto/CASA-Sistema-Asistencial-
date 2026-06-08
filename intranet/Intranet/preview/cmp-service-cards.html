@@ -1,0 +1,49 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 24px; background: var(--bg); }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .card {
+    background: white; border-radius: 12px;
+    padding: 24px 20px; text-align: center;
+    box-shadow: 0 2px 8px rgba(11,44,74,0.08);
+    border: 1px solid #E5E7EB;
+    position: relative; overflow: hidden;
+  }
+  .ic {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: linear-gradient(135deg, #E3EDF7, #b8e1f5);
+    color: #0B2C4A;
+    font-size: 22px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 12px;
+    box-shadow: 0 2px 8px rgba(11,44,74,0.08);
+  }
+  .ic.teal { background: linear-gradient(135deg, #D5F4E6, #a8e0c7); color: #16A085; }
+  .ic.orange { background: linear-gradient(135deg, #FDF0E6, #fad9b8); color: #E67E22; }
+  h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px; font-weight: 700; margin: 0 0 6px;
+    color: var(--text); letter-spacing: -0.2px;
+  }
+  p {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; color: var(--text-muted); margin: 0; line-height: 1.5;
+  }
+</style></head><body>
+  <div class="label">Service cards · icon chip on tint</div>
+  <div class="grid">
+    <div class="card">
+      <div class="ic">&#10010;</div><h3>Cobertura Médica</h3>
+      <p>Amplia red de médicos y especialistas, ambulatorio e internación.</p>
+    </div>
+    <div class="card">
+      <div class="ic teal">&#128657;</div><h3>Emergencias 24hs</h3>
+      <p>Servicio de emergencias disponible las 24 horas, los 365 días.</p>
+    </div>
+    <div class="card">
+      <div class="ic orange">&#9992;</div><h3>Asistencia Viajero</h3>
+      <p>Cobertura completa en viajes nacionales e internacionales.</p>
+    </div>
+  </div>
+</body></html>

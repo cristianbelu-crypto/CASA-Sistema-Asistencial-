@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "node",
+      "args": [
+        "build/index.js"
+      ],
+      "alwaysAllow": [
+        "create_page",
+        "navigate",
+        "screenshot",
+        "click",
+        "type",
+        "get_text_content",
+        "query_selector",
+        "get_all_links"
+      ]
+    }
+  }
+}

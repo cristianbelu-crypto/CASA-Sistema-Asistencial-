@@ -1,0 +1,25 @@
+<!-- @dsCard group="Colors" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 18px 24px; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-light); margin-bottom: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .sw { border-radius: 10px; padding: 14px 12px 10px; color: white; min-height: 92px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm); }
+  .sw .name { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 700; }
+  .sw .hex { font-family: 'IBM Plex Mono', monospace; font-size: 10px; opacity: 0.85; letter-spacing: 0.3px; }
+  .sw .role { font-family: 'Inter', sans-serif; font-size: 10px; opacity: 0.78; margin-top: auto; }
+  .s1 { background: #0B2C4A; }
+  .s2 { background: #071E33; }
+  .s3 { background: #1A5080; }
+  .s4 { background: #E3EDF7; color: #0B2C4A; }
+  .s4 .hex, .s4 .role { opacity: 1; color: #0B2C4A; }
+  .s5 { background: #1A3A6B; }
+</style></head><body>
+  <div class="label">Primary · navy family</div>
+  <div class="grid">
+    <div class="sw s1"><div><div class="name">Primary</div><div class="hex">#0B2C4A</div></div><div class="role">H1 · CTA · header</div></div>
+    <div class="sw s2"><div><div class="name">Primary dark</div><div class="hex">#071E33</div></div><div class="role">hover · footer</div></div>
+    <div class="sw s3"><div><div class="name">Primary light</div><div class="hex">#1A5080</div></div><div class="role">links · alt header</div></div>
+    <div class="sw s4"><div><div class="name">Primary tint</div><div class="hex">#E3EDF7</div></div><div class="role">info bg · chip</div></div>
+    <div class="sw s5"><div><div class="name">Intranet navy</div><div class="hex">#1A3A6B</div></div><div class="role">intranet topbar</div></div>
+  </div>
+</body></html>

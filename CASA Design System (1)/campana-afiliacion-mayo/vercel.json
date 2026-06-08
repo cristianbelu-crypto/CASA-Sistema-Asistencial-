@@ -1,0 +1,34 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/", "has": [{"type": "header", "key": "user-agent", "value": "(?i).*(Mobile|Android|iPhone|iPad|iPod).*"}], "destination": "/mobile", "permanent": false },
+    { "source": "/", "destination": "/landing", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/landing", "destination": "/landing.html" },
+    { "source": "/mobile", "destination": "/landing-mobile.html" },
+    { "source": "/promo", "destination": "/landing.html" },
+    { "source": "/cajaabogados", "destination": "/landing.html" },
+    { "source": "/canvas", "destination": "/canvas.html" },
+    { "source": "/preview", "destination": "/canvas.html" },
+    { "source": "/diseno", "destination": "/canvas.html" },
+    { "source": "/condiciones-promo.pdf", "destination": "/Condiciones%20generales%20PROMOCI%C3%93N%20.pdf" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}

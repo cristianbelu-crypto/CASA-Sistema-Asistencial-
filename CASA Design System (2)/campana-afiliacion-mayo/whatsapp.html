@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1400, initial-scale=1">
+<title>CASA · Un año de Ahorro · WhatsApp</title>
+<link rel="stylesheet" href="colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#f0eee9;font-family:var(--font-body)}
+  iframe{border:none;background:#fff;display:block}
+  .copybox{
+    background:#0B2C4A;color:#fff;border-radius:10px;padding:0;
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    position:relative;overflow:hidden;
+  }
+  .copybox h5{
+    margin:0;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;
+    background:#061B2E;font-family:var(--font-display);font-weight:600;font-size:13px;
+    letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.78);border-bottom:1px solid rgba(255,255,255,.1)
+  }
+  .copybox h5 .v{color:#E34F6F;font-weight:700}
+  .copybox button{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+    color:#fff;font-family:var(--font-body);font-size:11px;letter-spacing:.1em;
+    text-transform:uppercase;font-weight:600;padding:6px 12px;border-radius:4px;cursor:pointer;
+  }
+  .copybox button:hover{background:rgba(255,255,255,.18)}
+  .copybox button.ok{background:#1d7a4a;border-color:#1d7a4a}
+  .copybox pre{
+    margin:0;padding:18px 22px 24px;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:13.5px;line-height:1.5;color:#fff;white-space:pre-wrap;word-break:break-word;
+  }
+  .copybox pre b{color:#B7E5A4;font-weight:600}
+  .copybox pre .url{color:#0A9099;font-weight:600}
+
+  .note h4{
+    margin:0 0 10px;font-family:var(--font-display);font-weight:700;font-size:13px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--casa-navy)
+  }
+  .note .row{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.55;color:var(--fg-2)}
+  .note .row .k{flex:none;font-family:var(--font-display);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--casa-teal-dark);width:78px;padding-top:2px}
+  .note .row + .row{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(0,0,0,.08)}
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="design-canvas.jsx"></script>
+
+<script type="text/babel">
+function Frame({ src, scale = 1, w, h }) {
+  return (
+    <div style={{
+      width: w*scale, height: h*scale, overflow:'hidden', background:'#fff', position:'relative'
+    }}>
+      <iframe src={src} style={{
+        width: w, height: h,
+        transform: `scale(${scale})`, transformOrigin: '0 0',
+        border: 'none', background: '#fff'
+      }} />
+    </div>
+  );
+}
+
+function CopyBox({ title, variant, text, plainText }) {
+  const [copied, setCopied] = React.useState(false);
+  const onCopy = () => {
+    navigator.clipboard.writeText(plainText).then(()=>{
+      setCopied(true);
+      setTimeout(()=>setCopied(false), 1800);
+    });
+  };
+  return (
+    <div className="copybox">
+      <h5>
+        <span>{title} · <span className="v">{variant}</span></span>
+        <button className={copied?'ok':''} onClick={onCopy}>{copied?'¡Copiado!':'Copiar texto'}</button>
+      </h5>
+      <pre dangerouslySetInnerHTML={{__html:text}} />
+    </div>
+  );
+}
+
+const COPY_SOBRIO_HTML = `<b>CASA Sistema Asistencial · Programa para Abogados/as</b>
+
+Un año completo de descuento al asociarte a <b>ORIGEN</b> u <b>ORIGEN+</b>:
+
+<b>*50% OFF*</b> los primeros 3 meses
+<b>*25% OFF*</b> del mes 4 al 9
+<b>*10% OFF*</b> del mes 10 al 12
+
+➕ Adhesión sin cargo
+➕ Sin carencias en consultas
+
+Exclusivo para abogados/as colegiados/as de hasta 44 años.
+
+Simulá tu cuota y dejá tus datos:
+<span class="url">casa.org.ar/cajaabogados</span>`;
+
+const COPY_SOBRIO_PLAIN = `*CASA Sistema Asistencial · Programa para Abogados/as*
+
+Un año completo de descuento al asociarte a *ORIGEN* u *ORIGEN+*:
+
+*50% OFF* los primeros 3 meses
+*25% OFF* del mes 4 al 9
+*10% OFF* del mes 10 al 12
+
+➕ Adhesión sin cargo
+➕ Sin carencias en consultas
+
+Exclusivo para abogados/as colegiados/as de hasta 44 años.
+
+Simulá tu cuota y dejá tus datos:
+casa.org.ar/cajaabogados`;
+
+const COPY_IMPACTO_HTML = `Hola Dra./Dr. 👋
+
+Te paso una novedad de <b>CASA Sistema Asistencial</b> para profesionales del derecho:
+
+<b>50 · 25 · 10.</b>
+Así arranca tu primer año si sos abogado/a y tenés hasta 44.
+
+<b>*50% OFF*</b> meses 1–3
+<b>*25% OFF*</b> meses 4–9
+<b>*10% OFF*</b> meses 10–12
+
+Planes <b>ORIGEN</b> y <b>ORIGEN+</b>.
+Adhesión sin cargo · Sin carencias en consultas.
+
+→ <span class="url">casa.org.ar/cajaabogados</span>`;
+
+const COPY_IMPACTO_PLAIN = `Hola Dra./Dr. 👋
+
+Te paso una novedad de *CASA Sistema Asistencial* para profesionales del derecho:
+
+*50 · 25 · 10.*
+Así arranca tu primer año si sos abogado/a y tenés hasta 44.
+
+*50% OFF* meses 1–3
+*25% OFF* meses 4–9
+*10% OFF* meses 10–12
+
+Planes *ORIGEN* y *ORIGEN+*.
+Adhesión sin cargo · Sin carencias en consultas.
+
+→ casa.org.ar/cajaabogados`;
+
+const COPY_CORTO_HTML = `<b>CASA · Un año de ahorro</b> para abogados/as ≤44.
+
+50% / 25% / 10% OFF durante los primeros 12 meses en <b>ORIGEN</b> y <b>ORIGEN+</b>.
+Sin cargo de adhesión.
+
+→ <span class="url">casa.org.ar/cajaabogados</span>`;
+
+const COPY_CORTO_PLAIN = `*CASA · Un año de ahorro* para abogados/as ≤44.
+
+50% / 25% / 10% OFF durante los primeros 12 meses en *ORIGEN* y *ORIGEN+*.
+Sin cargo de adhesión.
+
+→ casa.org.ar/cajaabogados`;
+
+function App() {
+  return (
+    <DesignCanvas>
+
+      <DCSection id="overview" title="Pieza WhatsApp · Un año de Ahorro" subtitle="Imagen (cuadrada o status) + texto con formato WhatsApp. Pensado para reenvío en grupos de colegios profesionales y envío 1‑a‑1.">
+        <DCArtboard id="readme" label="Lectura rápida" width={520} height={760}>
+          <div style={{padding:'44px 40px',height:'100%',boxSizing:'border-box',background:'#fff',fontFamily:'var(--font-body)',color:'var(--fg-1)',overflow:'auto'}}>
+            <div style={{fontSize:12,letterSpacing:'.22em',textTransform:'uppercase',fontWeight:600,color:'var(--casa-origen)'}}>CASA · Canal WhatsApp</div>
+            <h1 style={{fontFamily:'var(--font-display)',fontWeight:700,fontSize:38,lineHeight:1.05,letterSpacing:'-.01em',textTransform:'uppercase',color:'var(--casa-navy)',margin:'12px 0 18px'}}>Un año de Ahorro · WhatsApp</h1>
+            <p style={{margin:'0 0 14px',fontSize:14,lineHeight:1.55,color:'var(--fg-2)'}}>Misma campaña que el email y la landing, adaptada al canal: pieza visual breve + texto con <b>*negritas*</b>, <b>_cursivas_</b> y emojis nativos de WhatsApp.</p>
+
+            <h4 style={{fontFamily:'var(--font-display)',fontSize:14,letterSpacing:'.06em',textTransform:'uppercase',color:'var(--casa-navy)',margin:'24px 0 8px'}}>Qué hay acá</h4>
+            <ul style={{margin:0,paddingLeft:18,fontSize:13.5,lineHeight:1.7,color:'var(--fg-1)'}}>
+              <li><b>2 imágenes cuadradas</b> 1080×1080 (impacto · sobrio)</li>
+              <li><b>1 estado vertical</b> 1080×1920 para Estado/Status</li>
+              <li><b>3 textos</b> listos para pegar — largo, corto y conversacional</li>
+              <li><b>Preview en chat</b> — cómo se ve enviado</li>
+            </ul>
+
+            <h4 style={{fontFamily:'var(--font-display)',fontSize:14,letterSpacing:'.06em',textTransform:'uppercase',color:'var(--casa-navy)',margin:'24px 0 8px'}}>Para exportar las imágenes</h4>
+            <p style={{margin:'0 0 10px',fontSize:13,lineHeight:1.55,color:'var(--fg-2)'}}>Cada pieza es un HTML autónomo del tamaño exacto. Abrila en focus (⤢), capturá la pantalla a tamaño real y la imagen queda lista para WhatsApp:</p>
+            <ul style={{margin:0,paddingLeft:18,fontSize:13,lineHeight:1.7,color:'var(--fg-2)'}}>
+              <li>Cuadrada → <code style={{background:'#f1f4f6',padding:'1px 5px',borderRadius:3,fontSize:11.5}}>wa-img-impacto.html</code> / <code style={{background:'#f1f4f6',padding:'1px 5px',borderRadius:3,fontSize:11.5}}>wa-img-sobrio.html</code></li>
+              <li>Estado → <code style={{background:'#f1f4f6',padding:'1px 5px',borderRadius:3,fontSize:11.5}}>wa-status.html</code></li>
+            </ul>
+
+            <div style={{marginTop:24,padding:'14px 16px',background:'#fff3cd',border:'1px solid #d4a017',borderRadius:6,fontSize:12.5,color:'#5a4400',lineHeight:1.5}}>
+              <b>Tip de difusión:</b> WhatsApp Business permite armar listas de difusión segmentadas. Para colegios de abogados con grupos públicos, mejor pedir a alguien del staff que reenvíe el set (imagen + texto) al hilo oficial.
+            </div>
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="formatos" label="Especificaciones · canal WhatsApp" width={460} height={760}>
+          <div style={{padding:'44px 36px',height:'100%',boxSizing:'border-box',background:'#fff',overflow:'auto'}}>
+            <div className="note">
+              <h4>Especificaciones</h4>
+              <div className="row"><div className="k">Cuadrada</div><div>1080×1080 px · JPG/PNG · ≤ 5 MB. Es el formato que mejor se ve en chat 1‑a‑1 y en grupos.</div></div>
+              <div className="row"><div className="k">Estado</div><div>1080×1920 px (9:16) · para Estado/Status. Caduca a las 24 hs — sirve para "recordar" la promo durante mayo/junio.</div></div>
+              <div className="row"><div className="k">Texto</div><div>WhatsApp admite *<b>negrita</b>*, _<i>cursiva</i>_, ~tachado~ y <code style={{background:'#f1f4f6',padding:'1px 5px',borderRadius:3,fontSize:11}}>monoespaciada</code>. Saltos de línea simples, link al final.</div></div>
+              <div className="row"><div className="k">Largo</div><div>Las primeras 3 líneas son las que se ven antes de "Leer más". El gancho va arriba.</div></div>
+              <div className="row"><div className="k">Link</div><div>Casa.org.ar arma preview automática — si lo querés sin preview, antepoder con un texto.</div></div>
+              <div className="row"><div className="k">Reenvío</div><div>Si la imagen lleva texto de campaña, ese contenido se vuelve permanente; el copy del mensaje es lo que se edita.</div></div>
+            </div>
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      <DCSection id="piezas" title="Imágenes" subtitle="Adjuntá una de estas al mensaje. Probá ambas — la de impacto funciona mejor para reenviar, la sobria para envíos institucionales del Colegio.">
+        <DCArtboard id="img-impacto" label="A · Impacto · 1080×1080" width={520} height={520}>
+          <Frame src="wa-img-impacto.html" w={1080} h={1080} scale={520/1080} />
+        </DCArtboard>
+
+        <DCArtboard id="img-sobrio" label="B · Sobrio · 1080×1080" width={520} height={520}>
+          <Frame src="wa-img-sobrio.html" w={1080} h={1080} scale={520/1080} />
+        </DCArtboard>
+
+        <DCArtboard id="status" label="C · Estado vertical · 1080×1920" width={300} height={534}>
+          <Frame src="wa-status.html" w={1080} h={1920} scale={300/1080} />
+        </DCArtboard>
+      </DCSection>
+
+      <DCSection id="textos" title="Textos para copiar/pegar" subtitle="WhatsApp respeta *negrita*, _cursiva_ y ~tachado~. Tocá «Copiar texto» y pegalo directamente en el chat.">
+        <DCArtboard id="copy-sobrio" label="1 · Texto largo · institucional" width={560} height={620}>
+          <div style={{padding:24,height:'100%',boxSizing:'border-box',background:'#f0eee9'}}>
+            <CopyBox title="Texto largo" variant="institucional" text={COPY_SOBRIO_HTML} plainText={COPY_SOBRIO_PLAIN} />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="copy-impacto" label="2 · Texto conversacional · 1‑a‑1" width={560} height={620}>
+          <div style={{padding:24,height:'100%',boxSizing:'border-box',background:'#f0eee9'}}>
+            <CopyBox title="Conversacional" variant="1-a-1" text={COPY_IMPACTO_HTML} plainText={COPY_IMPACTO_PLAIN} />
+          </div>
+        </DCArtboard>
+
+        <DCArtboard id="copy-corto" label="3 · Texto corto · para grupos" width={560} height={340}>
+          <div style={{padding:24,height:'100%',boxSizing:'border-box',background:'#f0eee9'}}>
+            <CopyBox title="Corto" variant="grupos" text={COPY_CORTO_HTML} plainText={COPY_CORTO_PLAIN} />
+          </div>
+        </DCArtboard>
+      </DCSection>
+
+      <DCSection id="preview" title="Cómo se ve enviado" subtitle="Combinación más típica: imagen «impacto» + texto «conversacional». Probá los tres textos cambiando la copia del bocadillo.">
+        <DCArtboard id="chat" label="Preview en chat · iPhone 14" width={460} height={920}>
+          <Frame src="wa-preview.html" w={460} h={920} scale={1} />
+        </DCArtboard>
+      </DCSection>
+
+    </DesignCanvas>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
+</script>
+
+</body>
+</html>

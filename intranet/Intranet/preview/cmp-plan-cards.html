@@ -1,0 +1,47 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 0; background: var(--bg); }
+  .wrap { padding: 22px 24px; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(11,44,74,0.08); position: relative; }
+  .card.feat { border: 2px solid #0B2C4A; }
+  .img { height: 90px; background-size: cover; background-position: center; }
+  .img-bas { background-color: #1A5080; background-image: linear-gradient(135deg,#1A3A6B,#2356A8); }
+  .img-plus { background: linear-gradient(135deg,#071E33,#0B2C4A); }
+  .head { padding: 14px 16px 10px; color: white; }
+  .head.bas { background: #1A5080; }
+  .head.plus { background: #071E33; }
+  .name { font-family: 'Poppins', sans-serif; font-size: 22px; font-weight: 900; letter-spacing: -0.5px; }
+  .tag { font-size: 10px; opacity: 0.85; font-family: 'Inter', sans-serif; }
+  .body { padding: 12px 16px 14px; }
+  .body li { list-style: none; padding: 4px 0; font-family: 'Inter', sans-serif; font-size: 11px; display: flex; gap: 6px; }
+  .body ul { margin: 0; padding: 0; }
+  .chk { color: #0B2C4A; font-weight: 800; }
+  .ribbon { position: absolute; top: 14px; right: -28px; background: #E67E22; color: white; font-size: 9px; font-weight: 700; padding: 3px 36px; transform: rotate(45deg); text-transform: uppercase; letter-spacing: 0.5px; }
+</style></head><body>
+  <div class="wrap">
+    <div class="label">Plan cards · web (BAS · PLUS featured)</div>
+    <div class="grid">
+      <div class="card">
+        <div class="img img-bas"></div>
+        <div class="head bas"><div class="name">BAS</div><div class="tag">Básico — Cobertura esencial</div></div>
+        <div class="body"><ul>
+          <li><span class="chk">✓</span> Consultas médicas generales</li>
+          <li><span class="chk">✓</span> Internación</li>
+          <li><span class="chk">✓</span> Urgencias y emergencias</li>
+        </ul></div>
+      </div>
+      <div class="card feat">
+        <div class="ribbon">Más completo</div>
+        <div class="img img-plus"></div>
+        <div class="head plus"><div class="name">PLUS</div><div class="tag">Completo — Máxima cobertura</div></div>
+        <div class="body"><ul>
+          <li><span class="chk">✓</span> Todo lo de MED</li>
+          <li><span class="chk">✓</span> Telemedicina ilimitada</li>
+          <li><span class="chk">✓</span> Asistencia al viajero</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</body></html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=900, initial-scale=1">
+<title>Integración del formulario · Brevo + GroupWise</title>
+<link rel="stylesheet" href="colors_and_type.css">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#fff;color:var(--fg-1);font-family:var(--font-body);font-size:15px;line-height:1.6}
+  .doc{max-width:780px;margin:0 auto;padding:56px 48px 80px}
+  .lockup{display:flex;align-items:stretch;height:42px;margin-bottom:32px}
+  .lockup .stripe{width:5px;background:#fff;border:1px solid var(--border-1);border-right:none}
+  .lockup .block{background:var(--casa-navy);padding:0 14px;display:flex;flex-direction:column;justify-content:center}
+  .lockup .name{font-family:var(--font-display);font-weight:700;font-size:22px;color:#fff;letter-spacing:.02em;line-height:1}
+  .lockup .sub{font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-top:2px}
+
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--casa-origen)}
+  h1{font-family:var(--font-display);font-weight:700;font-size:40px;line-height:1.05;letter-spacing:-.01em;text-transform:uppercase;color:var(--casa-navy);margin:12px 0 16px;text-wrap:balance}
+  .lede{font-size:17px;color:var(--fg-2);margin:0 0 40px;max-width:620px;line-height:1.55}
+
+  h2{font-family:var(--font-display);font-weight:600;font-size:24px;color:var(--casa-navy);margin:48px 0 14px;text-transform:uppercase;letter-spacing:.01em}
+  h3{font-family:var(--font-display);font-weight:600;font-size:18px;color:var(--casa-navy);margin:24px 0 8px}
+  p{margin:0 0 14px;color:var(--fg-1)}
+  ul{margin:0 0 16px;padding-left:22px;color:var(--fg-1)}
+  li{margin-bottom:8px}
+  code{font-family:var(--font-mono);font-size:13px;background:var(--casa-grey-100);padding:2px 6px;border-radius:3px;color:var(--casa-navy)}
+
+  /* Flow diagram */
+  .flow{margin:24px 0 36px;display:grid;grid-template-columns:repeat(5,1fr);gap:0;align-items:stretch}
+  .flow .node{background:#fff;border:1.5px solid var(--border-1);border-radius:10px;padding:18px 14px;text-align:center;display:flex;flex-direction:column;justify-content:center;min-height:120px}
+  .flow .node .lab{font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--casa-navy);text-transform:uppercase;letter-spacing:.04em}
+  .flow .node .desc{font-size:11px;color:var(--fg-2);margin-top:6px;line-height:1.4}
+  .flow .arrow{display:flex;align-items:center;justify-content:center;color:var(--casa-origen);font-size:22px;font-weight:300}
+  .flow .node.start{background:var(--casa-grey-50);border-color:var(--border-2)}
+  .flow .node.brevo{background:#ecf6f3;border-color:#0A9099}
+  .flow .node.brevo .lab{color:#0A9099}
+  .flow .node.groupwise{background:#fdeef0;border-color:#B92579}
+  .flow .node.groupwise .lab{color:#B92579}
+
+  table.fields{width:100%;border-collapse:collapse;margin:14px 0 28px;font-size:13.5px}
+  table.fields th,table.fields td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border-1);vertical-align:top}
+  table.fields th{background:var(--casa-grey-50);font-family:var(--font-display);font-weight:600;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--casa-navy)}
+  table.fields code{font-size:12px}
+
+  .callout{border-left:4px solid var(--casa-dorado);background:var(--casa-dorado-cl);padding:16px 20px;border-radius:0 6px 6px 0;margin:20px 0;font-size:14px;color:#5a4400}
+  .callout b{color:#3a2a00}
+  .callout.green{border-color:#1d7a4a;background:#e8f5ec;color:#0e4a2c}
+  .callout.green b{color:#0e4a2c}
+
+  .checklist{list-style:none;padding:0;margin:0 0 24px}
+  .checklist li{padding:10px 0 10px 30px;border-bottom:1px solid var(--border-1);position:relative;font-size:14px}
+  .checklist li::before{content:"";position:absolute;left:0;top:14px;width:14px;height:14px;border:1.5px solid var(--casa-origen);border-radius:3px}
+  .checklist li b{color:var(--casa-navy)}
+
+  pre{background:#061B2E;color:#cde;padding:18px 22px;border-radius:8px;overflow:auto;font-family:var(--font-mono);font-size:12.5px;line-height:1.55;margin:14px 0 24px}
+  pre .c{color:#7aa5d2}
+  pre .s{color:#B7E5A4}
+  pre .k{color:#d4a017}
+  pre .x{color:#E34F6F}
+
+  .step-row{display:grid;grid-template-columns:48px 1fr;gap:18px;margin:14px 0 22px;align-items:flex-start}
+  .step-row .num{width:38px;height:38px;border-radius:50%;background:var(--casa-navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:18px;line-height:1}
+  .step-row h3{margin:0 0 6px}
+  .step-row p{margin:0 0 8px;font-size:14px;color:var(--fg-2);line-height:1.55}
+</style>
+</head>
+<body>
+
+<div class="doc">
+
+  <div class="lockup">
+    <div class="stripe"></div>
+    <div class="block">
+      <div class="name">CASA</div>
+      <div class="sub">Sistema Asistencial</div>
+    </div>
+  </div>
+
+  <div class="eyebrow">Nota técnica · campaña Un año de Ahorro en CASA</div>
+  <h1>Cómo llega el lead<br>de la landing a tu casilla.</h1>
+  <p class="lede">Mantenemos exactamente el mismo flujo que ya tenés funcionando en la web actual: el visitante completa el formulario, los datos van a <strong>Brevo</strong>, y Brevo dispara un mail a tu casilla (que vive en <strong>GroupWise</strong>). GroupWise recibe SMTP estándar — no hay nada particular que configurar, es un mail más entre los que entran.</p>
+
+  <div class="callout green">
+    <b>TL;DR:</b> GroupWise no necesita "integrarse" con Brevo. GroupWise sólo necesita aceptar correo entrante (cosa que ya hace). El mail con los datos del lead llega a tu inbox como cualquier otro notification email. La integración real es <strong>Landing → Brevo</strong>; Brevo → GroupWise es simplemente SMTP.
+  </div>
+
+  <h2>El flujo, end to end</h2>
+
+  <div class="flow">
+    <div class="node start">
+      <div class="lab">Prospecto</div>
+      <div class="desc">Hace clic en el email y aterriza en la landing</div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node start">
+      <div class="lab">Form embebido</div>
+      <div class="desc">Completa los campos en la landing</div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node brevo">
+      <div class="lab">Brevo</div>
+      <div class="desc">Guarda contacto + dispara automation</div>
+    </div>
+  </div>
+  <div class="flow">
+    <div class="node brevo">
+      <div class="lab">Email transaccional</div>
+      <div class="desc">"Nuevo lead Ahorro en CASA"</div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node groupwise">
+      <div class="lab">GroupWise</div>
+      <div class="desc">SMTP-IN — el correo entra a tu dominio</div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node groupwise">
+      <div class="lab">Tu casilla</div>
+      <div class="desc">Ves el lead en GroupWise y reasignás a una representante</div>
+    </div>
+    <div class="arrow"></div>
+    <div></div>
+  </div>
+
+  <p style="font-size:13px;color:var(--fg-3);margin-top:-12px">El mismo flujo del form de contacto actual. Lo único nuevo: un campo oculto que identifica esta campaña, y una automation dedicada en Brevo.</p>
+
+  <h2>Paso a paso: qué le pedís a la consultora</h2>
+
+  <div class="step-row">
+    <div class="num">1</div>
+    <div>
+      <h3>Clonar el form actual</h3>
+      <p>La consultora ya tiene un formulario Brevo embebido en la web. Le pedís que <strong>duplique ese mismo form</strong> con el ID, los estilos y la lista de Brevo que ya usa, y lo embeba en esta landing. Cero código nuevo, cero validaciones nuevas, mismo destino.</p>
+    </div>
+  </div>
+
+  <div class="step-row">
+    <div class="num">2</div>
+    <div>
+      <h3>Sumar un campo oculto de identificación</h3>
+      <p>Para que las representantes sepan que un lead llega de esta campaña (y no del form genérico), sumamos un <strong>hidden input</strong> al snippet que clonan. Brevo lo guarda como atributo del contacto y se ve en el cuerpo del mail.</p>
+      <pre><span class="c">&lt;!-- agregar dentro del &lt;form&gt; de Brevo --&gt;</span>
+<span class="k">&lt;input</span> type=<span class="s">"hidden"</span> name=<span class="s">"CAMPANA"</span>          value=<span class="s">"ahorro-en-casa-abogados"</span><span class="k">&gt;</span>
+<span class="k">&lt;input</span> type=<span class="s">"hidden"</span> name=<span class="s">"UTM_SOURCE"</span>        value=<span class="s">"email-brevo"</span><span class="k">&gt;</span>
+<span class="k">&lt;input</span> type=<span class="s">"hidden"</span> name=<span class="s">"UTM_CAMPAIGN"</span>      value=<span class="s">"ahorro-en-casa-2026"</span><span class="k">&gt;</span></pre>
+      <p>Los <code>UTM</code> también se pueden poblar dinámicamente desde la URL si linkeás el email con parámetros, pero hardcodear acá ya alcanza para distinguir las dos fuentes (form genérico de la web vs. landing de la promo).</p>
+    </div>
+  </div>
+
+  <div class="step-row">
+    <div class="num">3</div>
+    <div>
+      <h3>Crear una automation dedicada en Brevo</h3>
+      <p>En el panel de Brevo, en <strong>Automation</strong>, duplicar la automation actual y filtrarla por <code>CAMPANA = ahorro-en-casa-abogados</code>. Las acciones:</p>
+      <ul>
+        <li>Enviar un mail transaccional a <code>afiliados@casa.org.ar</code> (tu casilla GroupWise) con todos los datos del lead.</li>
+        <li>Etiquetar el contacto con la lista <code>Ahorro-CASA-Abogados-2026</code> para reportes.</li>
+        <li><em>(Opcional)</em> Mandar un mail de bienvenida al prospecto confirmando que recibimos su solicitud.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step-row">
+    <div class="num">4</div>
+    <div>
+      <h3>GroupWise: no se toca</h3>
+      <p>GroupWise expone SMTP en el puerto 25/587 igual que cualquier servidor. Brevo le manda un mail a <code>afiliados@casa.org.ar</code> y vos lo ves en tu cliente de GroupWise. Lo único a verificar con tu equipo de IT:</p>
+      <ul>
+        <li><strong>SPF / DKIM / DMARC</strong> del dominio <code>casa.org.ar</code> incluyen a Brevo como remitente autorizado. Sin esto, los mails de Brevo pueden caer en SPAM o ser rechazados por el firewall de GroupWise. (Es lo mismo que ya hicieron para el form actual — si funciona, esto ya está.)</li>
+        <li><strong>Filtros de entrada</strong> de GroupWise no estén tirando mails de Brevo a Junk. Lo confirmás mandando un test desde la automation.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Cómo se ve el mail que vas a recibir</h2>
+
+  <pre><span class="c">De:    </span>Brevo Form &lt;noreply@sib.brevo.com&gt;
+<span class="c">Para:  </span><span class="x">afiliados@casa.org.ar</span>
+<span class="c">Asunto:</span> [Ahorro en CASA · Abogados] Nuevo lead — María Gómez
+
+<span class="k">Campaña:</span>      ahorro-en-casa-abogados
+<span class="k">Nombre:</span>       María Gómez
+<span class="k">Email:</span>        maria.gomez@correo.com
+<span class="k">WhatsApp:</span>     +54 9 11 5555-1234
+<span class="k">Edad:</span>         32
+<span class="k">Matrícula:</span>    T° 123 F° 4567 — CPACF
+<span class="k">Plan interés:</span> ORIGEN+
+<span class="k">Integrantes:</span>  Titular + 1
+<span class="k">Comentario:</span>   "Soy abogada del estudio X, me interesa para mí y mi hijo de 6."
+
+<span class="k">— enviado</span> 2026-05-15 14:32 GMT-3
+<span class="k">— ver en Brevo</span>: https://my.brevo.com/contact/12345</pre>
+
+  <p style="font-size:13px;color:var(--fg-3);margin-top:-12px">Con el asunto formateado así <code>[Ahorro en CASA · Abogados]</code> podés crear una <strong>regla en GroupWise</strong> que mueva esos mails a una carpeta específica o los reenvíe a la representante de turno. GroupWise tiene reglas nativas que esto resuelven en 30 segundos.</p>
+
+  <h2>Checklist antes de salir</h2>
+  <ul class="checklist">
+    <li><b>Form Brevo clonado</b> con campo oculto <code>CAMPANA</code> y embebido en la landing.</li>
+    <li><b>Automation Brevo</b> filtrando por esa campaña, con notificación a <code>afiliados@casa.org.ar</code>.</li>
+    <li><b>Lista Brevo</b> <code>Ahorro-CASA-Abogados-2026</code> creada para tagear los leads.</li>
+    <li><b>SPF/DKIM/DMARC</b> de <code>casa.org.ar</code> incluyen a Brevo (confirmar con IT — probablemente ya está).</li>
+    <li><b>Test de extremo a extremo</b>: enviás un lead falso y confirmás que el mail llega a tu inbox GroupWise.</li>
+    <li><b>Regla en GroupWise</b> que filtre el asunto <code>[Ahorro en CASA · Abogados]</code> a su propia carpeta.</li>
+    <li><b>Aviso a las representantes</b>: contactar leads dentro de las 24 hs hábiles y validar matrícula antes de aplicar el beneficio.</li>
+    <li><b>UTMs en los links</b> del email Brevo que sale a los prospectos (<code>?utm_source=email&amp;utm_campaign=ahorro-en-casa-2026</code>).</li>
+  </ul>
+
+  <h2>¿Y si quieren ir más lejos?</h2>
+  <p>Algunas mejoras opcionales que se pueden activar más adelante:</p>
+  <ul>
+    <li><strong>Webhook de Brevo → API interna</strong>: en vez de mail, Brevo manda los datos por HTTPS a un endpoint de CASA y la representante los ve directamente en una pantalla de su sistema (sin pasar por inbox).</li>
+    <li><strong>WhatsApp Business</strong>: además del mail, Brevo dispara un mensaje de WhatsApp al prospecto confirmando que recibimos su solicitud. Brevo lo soporta nativamente.</li>
+    <li><strong>Score de leads</strong>: armar reglas en Brevo que priorizen leads de ORIGEN+ por sobre ORIGEN, o de ciertos colegios de abogados.</li>
+    <li><strong>Reportes</strong>: tablero en Brevo con tasa de conversión email→landing→form completado, para A/B testing entre las dos variantes de mail.</li>
+  </ul>
+
+  <h2>Lo que necesito de tu lado</h2>
+  <ul>
+    <li>Contacto con la consultora para que clone el form Brevo y lo embeba en la landing.</li>
+    <li>Confirmación con IT de que SPF/DKIM/DMARC de casa.org.ar siguen vigentes para Brevo.</li>
+    <li>Confirmar el nombre exacto del programa, vigencia (si tiene), y si querés código identificador o no.</li>
+    <li>Confirmar valores de cuota ORIGEN+ (hoy uso placeholders en la calculadora; los reales los conocés vos).</li>
+    <li>Texto legal de privacidad de CASA, y la matrícula RNEMP que corresponde.</li>
+  </ul>
+
+  <p style="margin-top:48px;padding-top:24px;border-top:1px solid var(--border-1);font-size:13px;color:var(--fg-3)">Con esos inputs cerramos la conexión y la pieza pasa de mock a productiva. El formulario es la pieza más sensible — recomiendo que la consultora lo arme antes que cualquier otra cosa para poder testear el flujo Brevo→GroupWise en paralelo a los ajustes visuales.</p>
+
+</div>
+
+</body>
+</html>

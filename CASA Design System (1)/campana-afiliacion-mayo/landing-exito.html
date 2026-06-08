@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1280, initial-scale=1">
+  <title>CASA · Recibimos tu solicitud</title>
+  <link rel="stylesheet" href="colors_and_type.css">
+  <style>
+    * {
+      box-sizing: border-box
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: var(--fg-1);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.5
+    }
+
+    header.brand-header {
+      background: #fff;
+      border-bottom: 1px solid var(--border-1)
+    }
+
+    .brand-header .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 32px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      gap: 32px
+    }
+
+    .lockup {
+      display: flex;
+      align-items: stretch;
+      height: 48px
+    }
+
+    .lockup .stripe {
+      width: 6px;
+      background: #fff;
+      border: 1px solid var(--border-1);
+      border-right: none
+    }
+
+    .lockup .block {
+      background: var(--casa-navy);
+      padding: 0 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center
+    }
+
+    .lockup .name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 28px;
+      color: #fff;
+      letter-spacing: .02em;
+      line-height: 1
+    }
+
+    .lockup .sub {
+      font-size: 8.5px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: #fff;
+      margin-top: 2px
+    }
+
+    .success {
+      min-height: calc(100vh - 73px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--casa-grey-50);
+      padding: 64px 32px
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: var(--shadow-3);
+      max-width: 720px;
+      width: 100%;
+      overflow: hidden
+    }
+
+    .card-top {
+      background: var(--casa-gradient-banner-diagonal);
+      color: #fff;
+      padding: 56px 56px 42px;
+      position: relative;
+      text-align: center
+    }
+
+    .card-top::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(90deg, transparent 0 22px, rgba(255, 255, 255, .06) 22px 23px), repeating-linear-gradient(0deg, transparent 0 22px, rgba(255, 255, 255, .06) 22px 23px);
+      pointer-events: none
+    }
+
+    .check-wrap {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: #B7E5A4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1
+    }
+
+    .eyebrow {
+      position: relative;
+      z-index: 1;
+      font-size: 12px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: #B7E5A4
+    }
+
+    .card-top h1 {
+      position: relative;
+      z-index: 1;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 48px;
+      line-height: 1.05;
+      letter-spacing: -.01em;
+      text-transform: uppercase;
+      margin: 10px 0 12px;
+      color: #fff;
+      text-wrap: balance
+    }
+
+    .card-top p {
+      position: relative;
+      z-index: 1;
+      font-size: 17px;
+      color: rgba(255, 255, 255, .86);
+      margin: 0;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.5
+    }
+
+    .card-body {
+      padding: 48px 56px
+    }
+
+    .ref {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--casa-grey-50);
+      border: 1px solid var(--border-1);
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin-bottom: 32px
+    }
+
+    .ref .lab {
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--fg-2)
+    }
+
+    .ref .val {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--casa-navy);
+      font-weight: 700;
+      letter-spacing: .08em
+    }
+
+    .ref .code {
+      background: var(--casa-dorado-cl);
+      border: 1.5px dashed var(--casa-dorado);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: #5a4400;
+      font-weight: 700;
+      letter-spacing: .18em
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 32px;
+      margin: 0 0 32px
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 11px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: var(--border-1)
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 20px
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -25px;
+      top: 6px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #fff;
+      border: 2.5px solid var(--casa-teal);
+      box-shadow: 0 0 0 4px rgba(4, 145, 152, .12)
+    }
+
+    .timeline-item.done::before {
+      background: var(--casa-teal);
+      border-color: var(--casa-teal)
+    }
+
+    .timeline-item .when {
+      font-size: 11px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--casa-teal-dark);
+      margin-bottom: 4px
+    }
+
+    .timeline-item h4 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 18px;
+      color: var(--casa-navy);
+      margin: 0 0 4px;
+      text-transform: none;
+      letter-spacing: 0
+    }
+
+    .timeline-item p {
+      font-size: 14px;
+      color: var(--fg-2);
+      margin: 0;
+      line-height: 1.5
+    }
+
+    .actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-1)
+    }
+
+    .btn-primary {
+      background: var(--casa-navy);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 14px 22px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      letter-spacing: .02em;
+      text-decoration: none;
+      display: inline-block
+    }
+
+    .btn-ghost {
+      background: #fff;
+      border: 1px solid var(--border-2);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 13px 22px;
+      border-radius: 6px;
+      color: var(--casa-navy);
+      text-decoration: none;
+      display: inline-block;
+      cursor: pointer
+    }
+
+    .help {
+      text-align: center;
+      font-size: 13px;
+      color: var(--fg-3);
+      margin-top: 24px
+    }
+
+    .help a {
+      color: var(--casa-teal-dark);
+      text-decoration: underline
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="brand-header">
+    <div class="wrap">
+      <a href="/" class="lockup" aria-label="CASA Sistema Asistencial">
+        <div class="stripe"></div>
+        <div class="block">
+          <div class="name">CASA</div>
+          <div class="sub">Sistema Asistencial</div>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main class="success">
+    <div class="card">
+
+      <div class="card-top">
+        <div class="check-wrap">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0B2C4A" stroke-width="3"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </div>
+        <div class="eyebrow">Solicitud recibida</div>
+        <h1>¡Gracias, <span id="lead-name">María</span>!</h1>
+        <p>Recibimos tu solicitud para el programa <strong style="color:#fff">Un año de Ahorro en CASA</strong>. Una
+          representante te va a contactar en las próximas 24 hs hábiles para validar tu matrícula y activar el
+          beneficio.</p>
+      </div>
+
+      <div class="card-body">
+        <div class="ref">
+          <div>
+            <div class="lab">Nº de referencia</div>
+            <div class="val" id="lead-ref">CASA-2026-058124</div>
+          </div>
+          <div class="code">AHORRO EN CASA</div>
+        </div>
+
+        <div
+          style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--casa-teal-dark);margin-bottom:14px">
+          Qué sigue</div>
+
+        <ol class="timeline" style="list-style:none;padding-left:32px">
+          <li class="timeline-item done">
+            <div class="when">Hoy</div>
+            <h4>Recibimos tus datos</h4>
+            <p>Tu solicitud quedó registrada y notificamos a una representante CASA para que te contacte.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="when">En 24 hs hábiles</div>
+            <h4>Llamada de tu representante</h4>
+            <p>Una representante CASA se comunica al WhatsApp que dejaste, valida tu matrícula profesional y te asesora
+              sobre ORIGEN u ORIGEN+.</p>
+          </li>
+          <li class="timeline-item">
+            <div class="when">Al confirmar</div>
+            <h4>Activación inmediata</h4>
+            <p>Al confirmar la afiliación recibís tu credencial digital y podés empezar a usar la cobertura desde el
+              primer día (sin tiempos de espera en consultas).</p>
+          </li>
+          <li class="timeline-item">
+            <div class="when">Primeros 12 meses</div>
+            <h4>Descuento escalonado</h4>
+            <p>Mes 1 al 3: 50% OFF · Mes 4 al 9: 25% OFF · Mes 10 al 12: 10% OFF. Aplicado automáticamente sobre cada
+              factura.</p>
+          </li>
+        </ol>
+
+        <div class="actions">
+          <a href="/" class="btn-primary">Volver a la promo</a>
+          <a href="javascript:window.print()" class="btn-ghost">Descargar resumen (PDF)</a>
+          <a href="https://api.whatsapp.com/send?phone=5491126194543&text=Hola%20CASA,%20solicito%20asesoramiento%20sobre%20el%20programa%20de%20ahorro%20para%20abogados."
+            target="_blank" class="btn-ghost" style="border-color:#25D366;color:#25D366">Hablar por WhatsApp</a>
+        </div>
+
+        <div class="help">
+          ¿Tenés una urgencia? Llamanos al <a href="tel:08002222272"><strong>0800-222-2272</strong></a> o escribí a <a
+            href="mailto:infocasa@cajaabogados.org.ar">infocasa@cajaabogados.org.ar</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    // Read lead data from sessionStorage (set by landing.html on submit)
+    try {
+      const lead = JSON.parse(sessionStorage.getItem('casa_lead') || '{}');
+      if (lead.nombre) {
+        const firstName = lead.nombre.split(' ')[0];
+        document.getElementById('lead-name').textContent = firstName;
+      }
+      // Generate a believable reference number
+      const ref = 'CASA-2026-' + Math.floor(50000 + Math.random() * 50000);
+      document.getElementById('lead-ref').textContent = ref;
+    } catch (e) { }
+  </script>
+
+</body>
+
+</html>

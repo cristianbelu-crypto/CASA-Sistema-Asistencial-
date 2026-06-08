@@ -1,0 +1,17 @@
+/* shared card scaffolding — every preview card pulls this */
+@import url('../colors_and_type.css');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--white);
+  font-family: var(--font-body);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  padding: 20px 24px;
+  box-sizing: border-box;
+}
+* { box-sizing: border-box; }
+.card-pad { padding: 0; }

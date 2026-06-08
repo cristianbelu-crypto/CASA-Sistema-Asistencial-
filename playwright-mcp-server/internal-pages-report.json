@@ -1,0 +1,765 @@
+[
+  {
+    "url": "https://www.casa.org.ar/index.php",
+    "label": "home\nInicio",
+    "ok": true,
+    "status": 200,
+    "title": "CASA",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Lo que necesitas saber"
+      },
+      {
+        "level": "H2",
+        "text": "Confían en nosotros"
+      },
+      {
+        "level": "H2",
+        "text": "Asistencia al Viajero"
+      }
+    ],
+    "textLength": 1902,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 41,
+    "imagesNoAlt": 17,
+    "forms": 1,
+    "buttons": 8,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/delegaciones.php",
+    "label": "place\nDELEGACIONES",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Delegaciones",
+    "headings": [],
+    "textLength": 4537,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 36,
+    "imagesNoAlt": 24,
+    "forms": 1,
+    "buttons": 0,
+    "iframes": [
+      "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d26171.726138963677!2d-57.957208!3d-34.919854!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2e6323e072871%3A0x2eb3d7562ab614c1!2sAv.%2013%20821%2C%20La%20Plata%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1611791483717!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3280.1027995512727!2d-58.39465200000001!3d-34.702587!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccd1f885a924d%3A0x6fc725d0caa32!2sGdor.%20Carlos%20Tejedor%20203%2C%20B1824MVE%20Gran%20Buenos%20Aires%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1611792520600!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3195.544557153573!2d-59.86762978471065!3d-36.781491979952484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9594270b3f236c3d%3A0xd90769d1efbc02!2sAv.%20Juan%20Domingo%20Per%C3%B3n%20514%2C%20Azul%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1638900497939!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.0552894123052!2d-62.268676984654974!3d-38.71653957959896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95edbcad97031aa7%3A0x5bf06ce07b97dd14!2sSarmiento%2054%2C%20B8000%20Bah%C3%ADa%20Blanca%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1638900546889!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3284.1572203409232!2d-58.3868903!3d-34.6001857!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccac7063a6959%3A0x91bd09d692ba8980!2sViamonte%201354%2C%20C1015%20CABA!5e0!3m2!1ses!2sar!4v1638900581345!5m2!1ses!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3214.8280765575532!2d-57.67959008472362!3d-36.31647578005107!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95999e432e944f1b%3A0x9061f8cdd3822457!2sBelgrano%20160%2C%20B7100%20Dolores%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1639689475972!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3284.369854980463!2d-60.94755073477055!3d-34.59480793046187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sBARTOLOM%C3%89%20MITRE%20N%2083%2C%20JUNIN!5e0!3m2!1ses-419!2sar!4v1639689565047!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.176034274504!2d-58.56308398476841!3d-34.675506380440915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc62ec4fc7cd9%3A0x72915a508dde7f12!2sAVZ%2C%20Entre%20R%C3%ADos%202942%2C%20B1754%20San%20Justo%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1639689615491!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.4695430257725!2d-57.95986358476188!3d-34.91975928037879!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2e63241110979%3A0x60b2afdaaeabb459!2sC.%2048%20914%2C%20B1900ANL%20La%20Plata%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1639689642073!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1639.2517729899182!2d-58.4282618418307!3d-34.74290624510594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccd85a459a5e3%3A0x50989c67fc96d71!2sAlberto%20Larroque%202360%2C%20Villa%20Centenario%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1639689667279!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3143.6690825878177!2d-57.549632884675624!3d-38.00817847971753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584dc18b500c16d%3A0x14a7c36968d7c44f!2sGasc%C3%B3n%202141%2C%20B7600FMQ%20Mar%20del%20Plata%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1639689763886!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d52515.05980865563!2d-59.430714!3d-34.649873!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc73741457da7b%3A0x2dd538d5e871e91c!2sC.%2027%20641%2C%20Mercedes%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1639767705050!5m2!1ses!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.385041271538!2d-58.797105484769176!3d-34.644977680448825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc944559e94425%3A0xa937da0645ca26c0!2sConcejal%20Alberto%20Rosset%20341%2C%20B1744OBG%20Moreno%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1639767796794!5m2!1ses!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.163555884462!2d-58.62767868476905!3d-34.65057218044744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc75e59f42871%3A0x70bbded3c96f2e17!2sGral.%20Juan%20Jos%C3%A9%20Valle%20219%2C%20B1708%20Mor%C3%B3n%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1639767876171!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3120.2353058432777!2d-58.741606984659754!3d-38.55139207962556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x958fbd62e8ca98a3%3A0x75966c5eb30acc22!2sC.%2062%202710%2C%20B7630HGH%20Necochea%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1639767933784!5m2!1ses!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.9706400280315!2d-60.57933308478924!3d-33.8904099806503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b9b555ec202c75%3A0xdc18c1c00b5c5d3d!2sRivadavia%20318%2C%20Pergamino%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1640603423253!5m2!1ses!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3279.484432727204!2d-58.25955588476735!3d-34.71818168043006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a32e3e2b99c40d%3A0x45d29ce63bf595a!2sAlvear%20414%2C%20Quilmes%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1640603541357!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3289.3293412120497!2d-58.515361084773936!3d-34.46916858049453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb033c1071507%3A0x6768b19e1f4c74cf!2sAcassuso%20454%2C%20B1642CGJ%20San%20Isidro%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1640603630978!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.818109105687!2d-58.54117298477078!3d-34.58346868046476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb79d8d80a005%3A0x6390637278a9aad3!2sAv.%20101%20Dr.%20Ricardo%20Balb%C3%ADn%201752%2C%20B1650%20Buenos%20Aires%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1640604062999!5m2!1ses-419!2sar",
+      "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d26669.051718674564!2d-60.216837!3d-33.328449!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc9916845adbd%3A0xe55f0c62986159e5!2sSan%20Nicol%C3%A1s%20133%2C%20C1407%20DCA%2C%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1640604170101!5m2!1ses!2sar",
+      "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d51665.33009526604!2d-62.736225!3d-35.969393!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95c17c074af05f91%3A0x8c4caf058e9063f3!2s9%20de%20Julio%2030%2C%20B6400%20Trenque%20Lauquen%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1640604260161!5m2!1ses!2sar",
+      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3301.4477873646083!2d-58.968083085211155!3d-34.16046734168593!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bb724ad0b885bd%3A0xcaf55bc4c92820ae!2sFrench%20231%2C%20Campana%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1650627314339!5m2!1ses-419!2sar"
+    ]
+  },
+  {
+    "url": "https://www.casa.org.ar/contacto.php",
+    "label": "Contactos",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Contacto y Sugerencias",
+    "headings": [
+      {
+        "level": "H3",
+        "text": "CENTRO DE ATENCION INTEGRAL CASA"
+      }
+    ],
+    "textLength": 853,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 2,
+    "forms": 2,
+    "buttons": 2,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/quiero-afiliarme.php",
+    "label": "Quiero Afiliarme",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Quiero Afiliarme",
+    "headings": [],
+    "textLength": 1330,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 18,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 1,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/mi-cobertura-casa.php",
+    "label": "Mi cobertura CASA",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Mi cobertura CASA",
+    "headings": [
+      {
+        "level": "H1",
+        "text": "MI COBERTURA CASA"
+      },
+      {
+        "level": "H2",
+        "text": "Te presentamos toda la información acerca de la cobertura de tu plan y los servicios que CASA tiene para vos."
+      },
+      {
+        "level": "H3",
+        "text": "Uso de mi credencial"
+      },
+      {
+        "level": "H3",
+        "text": "¿Cómo leer mi factura?"
+      },
+      {
+        "level": "H3",
+        "text": "Copagos"
+      },
+      {
+        "level": "H3",
+        "text": "Formulario"
+      }
+    ],
+    "textLength": 1739,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 1,
+    "imagesTotal": 27,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 4,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/",
+    "label": "Formularios",
+    "ok": true,
+    "status": 200,
+    "title": "CASA",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Lo que necesitas saber"
+      },
+      {
+        "level": "H2",
+        "text": "Confían en nosotros"
+      },
+      {
+        "level": "H2",
+        "text": "Asistencia al Viajero"
+      }
+    ],
+    "textLength": 1902,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 41,
+    "imagesNoAlt": 17,
+    "forms": 1,
+    "buttons": 8,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/cartilla.php",
+    "label": "Cartilla de prestadores",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Cartilla",
+    "headings": [],
+    "textLength": 781,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 23,
+    "imagesNoAlt": 2,
+    "forms": 2,
+    "buttons": 1,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=28",
+    "label": "EMERGENCIAS",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - EMERGENCIAS Y URGENCIAS",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "EMERGENCIAS Y URGENCIAS"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 3036,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "EMERGENCIAS Y URGENCIAS",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3067",
+    "label": "UN AÑO DE AHORRO EN CASA\n\nORIGEN Y ORIGEN+, COBERTURA CLARA ",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Un año de ahorro en CASA",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Un año de ahorro en CASA"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2735,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Un año de ahorro en CASA",
+    "h1Count": 0,
+    "imagesTotal": 21,
+    "imagesNoAlt": 3,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3071",
+    "label": "CAMPAÑA DE VACUNACIÓN ANTIGRIPAL 2026\n\nVACUNARTE ES CUIDARTE",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Campaña de Vacunación antigripal 2026",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Campaña de Vacunación antigripal 2026"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2991,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Campaña de Vacunación antigripal 2026",
+    "h1Count": 0,
+    "imagesTotal": 19,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3053",
+    "label": "TU CREDENCIAL, SIEMPRE VIGENTE Y AL ALCANCE DE TU MANO\n\nVer ",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Tu credencial, siempre vigente y al alcance de tu mano",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Tu credencial, siempre vigente y al alcance de tu mano"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2645,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Tu credencial, siempre vigente y al alcance de tu mano",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3055",
+    "label": "DIABETES\n\nOPERATORIA PARA LA PROVISIÓN DE INSUMOS Y MEDICAME",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - DIABETES",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "DIABETES"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 4271,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "DIABETES",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3038",
+    "label": "TU MÉDICO A UN CLICK DE DISTANCIA\n\nVer más",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Tu médico a un click de distancia",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Tu médico a un click de distancia"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2731,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Tu médico a un click de distancia",
+    "h1Count": 0,
+    "imagesTotal": 15,
+    "imagesNoAlt": 2,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3026",
+    "label": "AHORA PODÉS ADHERIR AL DÉBITO AUTOMÁTICO DESDE LA WEB\n\nVer m",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Ahora podés adherir al débito automático desde la web",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Ahora podés adherir al débito automático desde la web"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2663,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Ahora podés adherir al débito automático desde la web",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=2999",
+    "label": "AHORRÁ EN TU CUOTA CASA CON BANCO MACRO\n\nVer más",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Ahorrá en tu cuota CASA con Banco Macro",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Ahorrá en tu cuota CASA con Banco Macro"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2134,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Ahorrá en tu cuota CASA con Banco Macro",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/programas-especiales.php",
+    "label": "Programas Especiales",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Programas Especiales",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Programas Especiales"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 1760,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 22,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/descarga-de-formularios.php",
+    "label": "Descarga de formularios",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Descarga de formularios",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Descarga de formularios"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 3056,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 52,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=2980",
+    "label": "Medios de Pago",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Medios de pago",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Medios de pago"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 4185,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Medios de pago",
+    "h1Count": 0,
+    "imagesTotal": 23,
+    "imagesNoAlt": 10,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=697",
+    "label": "Conocé CASA Móvil",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - ¡Descargá la App CASA Móvil y mantenete al día!",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "¡Descargá la App CASA Móvil y mantenete al día!"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 3371,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "¡Descargá la App CASA Móvil y mantenete al día!",
+    "h1Count": 0,
+    "imagesTotal": 21,
+    "imagesNoAlt": 3,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3079",
+    "label": "(página 20)",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - En mayo, adecuamos la cuota mensual para seguir garantizando una cobertura de calidad",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "En mayo, adecuamos la cuota mensual para seguir garantizando una cobertura de calidad"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2324,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "En mayo, adecuamos la cuota mensual para seguir garantizando una cobertura de calidad",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=1914",
+    "label": "(página 21)",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Presentación certificados de estudios 2026",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Presentación certificados de estudios 2026"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2376,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Presentación certificados de estudios 2026",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3009",
+    "label": "(página 22)",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Salud mental ambulatoria",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Salud mental ambulatoria"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2832,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Salud mental ambulatoria",
+    "h1Count": 0,
+    "imagesTotal": 15,
+    "imagesNoAlt": 2,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3012",
+    "label": "(página 23)",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Te recordamos la gestión de prestaciones bioquímicas",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Te recordamos la gestión de prestaciones bioquímicas"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 3025,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Te recordamos la gestión de prestaciones bioquímicas",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticia.php?n=3048",
+    "label": "(página 24)",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Pagá tu cuota CASA con transferencia bancaria",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Pagá tu cuota CASA con transferencia bancaria"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 2287,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": "Pagá tu cuota CASA con transferencia bancaria",
+    "h1Count": 0,
+    "imagesTotal": 14,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  },
+  {
+    "url": "https://www.casa.org.ar/noticias.php",
+    "label": "Ver listado de notas...",
+    "ok": true,
+    "status": 200,
+    "title": "CASA - Noticias",
+    "headings": [
+      {
+        "level": "H2",
+        "text": "Listado de Noticias"
+      },
+      {
+        "level": "H3",
+        "text": "Noticias Generales"
+      },
+      {
+        "level": "H3",
+        "text": "Prevención CASA"
+      }
+    ],
+    "textLength": 3114,
+    "textPreview": "place DELEGACIONES CAJA DE LA ABOGACÍA person_outline CASA ONLINE Contactos menu place DELEGACIONES CAJA DE LA ABOGACÍA home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Formularios Cartilla de prestadores Contactos home Inicio Institucional keyboard_arrow_down Quiero Afiliarme Mi cobertura CASA Cartilla de prestadore",
+    "description": null,
+    "ogTitle": null,
+    "h1Count": 0,
+    "imagesTotal": 20,
+    "imagesNoAlt": 1,
+    "forms": 2,
+    "buttons": 0,
+    "iframes": []
+  }
+]

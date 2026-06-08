@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>body{margin:0;background:#fff;font-family:monospace;font-size:14px;padding:8px}#status{color:#c00;white-space:pre-wrap}img{display:block;border:1px solid #000;margin-top:8px}</style></head>
+<body>
+<div id="status">loading…</div>
+<img id="out"/>
+<script type="module">
+const s = document.getElementById('status');
+try {
+  const pdfjs = await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.7.76/build/pdf.min.mjs');
+  pdfjs.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.7.76/build/pdf.worker.min.mjs';
+  s.textContent = 'pdfjs loaded';
+  const pdf = await pdfjs.getDocument({ url:'assets/brand-source/LOGOS CASA y ORIGEN.pdf', standardFontDataUrl:'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.7.76/standard_fonts/' }).promise;
+  s.textContent = 'pages: '+pdf.numPages;
+  const page = await pdf.getPage(1);
+  const vp = page.getViewport({ scale: 1.5 });
+  const c = document.createElement('canvas');
+  c.width = vp.width; c.height = vp.height;
+  const ctx = c.getContext('2d');
+  ctx.fillStyle='#bbb'; ctx.fillRect(0,0,vp.width,vp.height);
+  await page.render({ canvasContext: ctx, viewport: vp }).promise;
+  s.textContent = 'rendered '+Math.round(vp.width)+'x'+Math.round(vp.height);
+  document.getElementById('out').src = c.toDataURL('image/png');
+} catch(e) {
+  s.textContent = 'ERROR: ' + (e && e.message ? e.message : String(e));
+}
+</script>
+</body></html>

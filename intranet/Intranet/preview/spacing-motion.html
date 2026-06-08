@@ -1,0 +1,17 @@
+<!-- @dsCard group="Spacing" -->
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css"><style>
+  body { padding: 20px 24px; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-light); margin-bottom: 16px; }
+  .row { display: flex; align-items: center; gap: 16px; margin-bottom: 10px; padding: 10px 14px; background: var(--bg); border-radius: 8px; }
+  .key { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--web-primary); font-weight: 700; min-width: 80px; }
+  .val { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--text-muted); flex: 1; }
+  .use { font-family: 'Inter', sans-serif; font-size: 11px; color: var(--text); }
+</style></head><body>
+  <div class="label">Motion · easing + duration</div>
+  <div class="row"><span class="key">--ease</span><span class="val">cubic-bezier(0.4, 0, 0.2, 1)</span><span class="use">all transitions</span></div>
+  <div class="row"><span class="key">--t-fast</span><span class="val">0.14s</span><span class="use">small hover state changes</span></div>
+  <div class="row"><span class="key">--t</span><span class="val">0.18s</span><span class="use">buttons · links · chips</span></div>
+  <div class="row"><span class="key">--t-med</span><span class="val">0.3s</span><span class="use">card lifts · transforms</span></div>
+  <div class="row"><span class="key">float</span><span class="val">20–25s ease-in-out infinite</span><span class="use">hero blobs (vertical drift only)</span></div>
+  <div class="row"><span class="key">pulse</span><span class="val">2s infinite · 1 → 0.35 → 1</span><span class="use">status dot · live indicator</span></div>
+</body></html>

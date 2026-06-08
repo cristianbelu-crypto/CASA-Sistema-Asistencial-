@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>WhatsApp · Sobrio · 1080×1080</title>
+<link rel="stylesheet" href="colors_and_type.css">
+<style>
+  html,body{margin:0;padding:0;background:#222;font-family:var(--font-body)}
+  .canvas{
+    width:1080px;height:1080px;position:relative;overflow:hidden;box-sizing:border-box;
+    background:linear-gradient(160deg,#0B2C4A 0%,#0B2C4A 48%,#049198 100%);
+    color:#fff;
+  }
+  /* decorative diagonal lines */
+  .canvas::before{
+    content:"";position:absolute;inset:0;
+    background-image:repeating-linear-gradient(135deg,transparent 0 64px,rgba(255,255,255,.03) 64px 65px);
+    pointer-events:none;
+  }
+
+  .top{
+    position:absolute;top:64px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:flex-start;
+  }
+  .lockup{display:flex;align-items:center;gap:20px}
+  .lockup .bar{width:6px;height:64px;background:#fff}
+  .lockup .name{font-family:var(--font-display);font-weight:800;font-size:46px;color:#fff;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+  .lockup .sub{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-top:6px;font-weight:500}
+  .pill{
+    border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:10px 22px;
+    font-size:14px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#fff;
+  }
+
+  .eyebrow{
+    position:absolute;top:260px;left:64px;
+    font-size:15px;letter-spacing:.32em;text-transform:uppercase;font-weight:700;color:#E34F6F;
+  }
+  .eyebrow::before{
+    content:"";display:inline-block;vertical-align:middle;width:48px;height:2px;background:#E34F6F;margin-right:16px;
+  }
+  h1{
+    position:absolute;top:300px;left:64px;right:64px;margin:0;
+    font-family:var(--font-display);font-weight:800;font-size:148px;line-height:.92;
+    text-transform:uppercase;letter-spacing:-.025em;color:#fff;
+  }
+  h1 em{font-style:normal;color:#B7E5A4}
+
+  /* percent row */
+  .row{
+    position:absolute;left:64px;right:64px;bottom:280px;
+    display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;
+    border-top:1.5px solid rgba(255,255,255,.25);
+    border-bottom:1.5px solid rgba(255,255,255,.25);
+  }
+  .col{padding:34px 28px;border-right:1.5px solid rgba(255,255,255,.18)}
+  .col:last-child{border-right:none}
+  .col .pct{
+    font-family:var(--font-display);font-weight:800;font-size:160px;line-height:.85;letter-spacing:-.03em;
+    color:#fff;
+  }
+  .col .pct .sym{font-size:60px;color:rgba(255,255,255,.7)}
+  .col .lbl{
+    margin-top:14px;font-family:var(--font-display);font-weight:600;font-size:18px;
+    letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.78);
+  }
+
+  .body{
+    position:absolute;left:64px;right:300px;bottom:180px;
+    font-size:22px;line-height:1.4;color:rgba(255,255,255,.86);font-weight:400;
+    max-width:680px;
+  }
+  .body b{color:#fff;font-weight:600}
+
+  .foot{
+    position:absolute;left:0;right:0;bottom:0;height:110px;
+    background:rgba(6,27,46,.55);
+    border-top:1.5px solid rgba(255,255,255,.12);
+    display:flex;align-items:center;justify-content:space-between;padding:0 64px;box-sizing:border-box;
+  }
+  .foot .meta{font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.65);font-weight:500}
+  .foot .url{font-family:var(--font-display);font-weight:700;font-size:32px;letter-spacing:.02em;color:#fff;text-transform:uppercase}
+  .foot .url .arrow{color:#B7E5A4;margin-right:10px}
+</style>
+</head>
+<body>
+<div class="canvas">
+
+  <div class="top">
+    <div class="lockup">
+      <div class="bar"></div>
+      <div>
+        <div class="name">CASA</div>
+        <div class="sub">Sistema Asistencial</div>
+      </div>
+    </div>
+    <div class="pill">Abogados/as · ≤ 44</div>
+  </div>
+
+  <div class="eyebrow">Programa exclusivo</div>
+  <h1>Un año<br>de <em>ahorro</em>.</h1>
+
+  <div class="row">
+    <div class="col">
+      <div class="pct">50<span class="sym">%</span></div>
+      <div class="lbl">Meses 1 — 3</div>
+    </div>
+    <div class="col">
+      <div class="pct">25<span class="sym">%</span></div>
+      <div class="lbl">Meses 4 — 9</div>
+    </div>
+    <div class="col">
+      <div class="pct">10<span class="sym">%</span></div>
+      <div class="lbl">Meses 10 — 12</div>
+    </div>
+  </div>
+
+  <div class="body">
+    Descuento escalonado durante los primeros <b>12 meses</b> en los planes <b>ORIGEN</b> y <b>ORIGEN+</b>. Para abogados/as colegiados/as de hasta 44 años.
+  </div>
+
+  <div class="foot">
+    <div class="meta">Adhesión sin cargo · Sin carencias</div>
+    <div class="url"><span class="arrow">→</span> casa.org.ar/cajaabogados</div>
+  </div>
+</div>
+</body>
+</html>
